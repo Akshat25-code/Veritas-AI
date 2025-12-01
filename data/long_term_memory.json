@@ -268,5 +268,35 @@
     "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
     "truth_score": 60,
     "investigation_id": "49a0649a-e0fc-4cb8-8f7a-f02d2ed6a604"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 2,
+    "investigation_id": "b90f9ba0-36e0-40f0-a763-2dedd139053e"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "cf30fecf-522d-4062-8848-ee21d04eec33"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "cb2aef20-6c61-422c-876b-e5d264f3e91c"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "cc04cc7c-f4fc-40bd-9665-97cfe0f19ac6"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "62c3e907-afcf-4fb8-8762-c143141a5d87"
   }
 ]

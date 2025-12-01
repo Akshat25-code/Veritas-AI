@@ -1,27 +1,44 @@
-# Ignore TestSprite MCP config to avoid committing secrets
-.vscode/mcp.json
-
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Distribution / packaging
+*.so
+.Python
 build/
+develop-eggs/
 dist/
+downloads/
+eggs/
 .eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-# Virtual environments
-.env
-.venv
+# Virtual Env
 venv/
+env/
 ENV/
 
-# VS Code local settings
-.vscode/*.code-snippets
-.vscode/settings.json
+# Environment Variables
+.env
 
-# OS files
-.DS_Store
-Thumbs.db
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project specific
+*.pdf
+*.mp3
+docs/*.png
+!docs/home_page.png
+!docs/app_interface.png

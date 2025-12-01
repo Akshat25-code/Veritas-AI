@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VeritasVerdict",
+  "type": "object",
+  "required": [
+    "verdict",
+    "truth_score",
+    "bias_radar",
+    "confidence_score",
+    "sources_tier",
+    "eli5",
+    "related_queries",
+    "schema_version",
+    "investigation_id"
+  ],
+  "properties": {
+    "verdict": { "type": "string" },
+    "truth_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "bias_radar": {
+      "type": "object",
+      "required": ["political", "emotional", "corporate"],
+      "properties": {
+        "political": { "type": "integer", "minimum": -100, "maximum": 100 },
+        "emotional": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "corporate": { "type": "integer", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "confidence_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "sources_tier": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "tier", "reason"],
+        "properties": {
+          "name": { "type": "string" },
+          "tier": { "type": "string", "enum": ["S", "A", "B", "C", "F"] },
+          "reason": { "type": "string" },
+          "url": { "type": "string" }
+        }
+      }
+    },
+    "eli5": { "type": "string" },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "url", "summary"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "summary": { "type": "string" },
+          "stance": { "type": "string", "enum": ["supports", "refutes", "neutral"] }
+        }
+      }
+    },
+    "related_queries": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string" } },
+    "schema_version": { "type": "string" },
+    "investigation_id": { "type": "string" },
+    "errors": { "type": "array", "items": { "type": "string" } }
+  }
+}

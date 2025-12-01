@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Streamlit UI",
+      "type": "shell",
+      "command": "python",
+      "args": ["-m", "streamlit", "run", "main.py"],
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run FastAPI service",
+      "type": "shell",
+      "command": "python",
+      "args": ["-m", "uvicorn", "api.service:app", "--host", "0.0.0.0", "--port", "8000", "--reload"],
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tests (pytest)",
+      "type": "shell",
+      "command": "python",
+      "args": ["-m", "pytest", "-q"],
+      "group": "test",
+  "problemMatcher": ["$python"]
+    },
+    {
+      "label": "Run evaluation benchmarks",
+      "type": "shell",
+      "command": "python",
+      "args": ["evaluation/runner.py"],
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

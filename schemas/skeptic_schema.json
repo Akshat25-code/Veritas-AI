@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SkepticCritique",
+  "type": "object",
+  "required": [
+    "summary",
+    "biases",
+    "fallacies",
+    "missing_context",
+    "source_reliability",
+    "coverage_score",
+    "schema_version"
+  ],
+  "properties": {
+    "summary": { "type": "string" },
+    "biases": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "fallacies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "missing_context": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "source_reliability": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "rating", "reason"],
+        "properties": {
+          "source": { "type": "string" },
+          "rating": { "type": "string", "enum": ["High", "Medium", "Low"] },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "coverage_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "schema_version": { "type": "string", "const": "1.0" }
+  },
+  "additionalProperties": false
+}

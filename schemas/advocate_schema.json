@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DevilsAdvocateResult",
+  "type": "object",
+  "required": ["counter_argument", "uncertainty_flag"],
+  "properties": {
+    "counter_argument": { "type": "string" },
+    "uncertainty_flag": { "type": "boolean" },
+    "reason": { "type": "string" }
+  }
+}

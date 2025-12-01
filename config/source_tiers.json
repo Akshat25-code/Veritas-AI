@@ -1,0 +1,13 @@
+{
+  "nasa.gov": {"tier": "S", "reason": "Official US space agency"},
+  "nih.gov": {"tier": "S", "reason": "US National Institutes of Health"},
+  "who.int": {"tier": "S", "reason": "World Health Organization"},
+  "nature.com": {"tier": "S", "reason": "Peer‑reviewed journal"},
+  "science.org": {"tier": "S", "reason": "AAAS journal"},
+  "britannica.com": {"tier": "A", "reason": "Editorial encyclopedia"},
+  "wikipedia.org": {"tier": "A", "reason": "Community‑edited reference; good for overview"},
+  "stanford.edu": {"tier": "A", "reason": "Academic institution"},
+  "mit.edu": {"tier": "A", "reason": "Academic institution"},
+  "harvard.edu": {"tier": "A", "reason": "Academic institution"},
+  "ox.ac.uk": {"tier": "A", "reason": "Academic institution"}
+}

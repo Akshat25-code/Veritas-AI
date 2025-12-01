@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug FastAPI (Uvicorn)",
+  "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["api.service:app", "--reload", "--port", "8000"],
+      "jinja": true,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Streamlit UI",
+  "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "main.py"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

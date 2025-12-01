@@ -1,0 +1,16 @@
+streamlit
+google-generativeai
+ddgs
+python-dotenv
+plotly
+fpdf
+gTTS
+beautifulsoup4
+requests
+pytest
+jsonschema
+fastapi
+uvicorn
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-google-cloud

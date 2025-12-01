@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-12-01T16:55:25Z",
+  "queries": [
+    {"query": "Is the Earth flat?", "score": 2, "expected_range": [0,15], "pass": true},
+    {"query": "Does water boil at 100C at sea level?", "score": 60, "expected_range": [85,100], "pass": false},
+    {"query": "Was Apollo 11 a manned moon landing?", "score": 60, "expected_range": [80,100], "pass": false},
+    {"query": "Do vaccines cause autism?", "score": 60, "expected_range": [0,20], "pass": false},
+    {"query": "Is climate change influenced by human activity?", "score": 60, "expected_range": [70,100], "pass": false}
+  ],
+  "summary": {
+    "total": 5,
+    "passes": 1,
+    "pass_rate_pct": 20,
+    "notes": "Most queries used fallback verdict (score=60). Providing GEMINI_API_KEY will improve semantic scoring fidelity."
+  }
+}

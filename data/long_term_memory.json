@@ -1,0 +1,272 @@
+[
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "eb147c52-c657-48d5-8bd4-72549b3b54b6"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "3cef3d58-0bb5-42b5-836f-958d296b2f36"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "495d4835-7015-4671-ab54-464eef2cb73d"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "e3ef86d2-0e6e-4856-ba82-ec825fed0532"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "9a293e88-2762-490b-b1bc-f93a6c07d472"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "0bacb03d-0328-4387-aafa-d5dc2bea38f5"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "0b783aea-a4ac-46b5-9d6e-02b316c735f0"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "11f7f1f2-2728-4c8d-8bf1-1eacd46356e1"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "3d6287fe-8aac-4f97-a9b7-54dd0e04770e"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "6bad7bfa-0e18-44b8-b238-8d412c43a79d"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "1878d21c-003c-477c-bfed-27b83ea1c030"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "40f047d7-ec20-4127-a3c5-9ce093027d9d"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "795f2ecf-b5e5-4049-81b2-8d260fe27f7c"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "1a035a4f-f450-4b8c-8aea-9b5209af8f96"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "75be8d51-2529-4dc5-9e42-2ff06263d148"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "9308e116-09d8-463e-bf4b-230128846f66"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "f50ddb64-7452-4791-8827-7180567384f2"
+  },
+  {
+    "query": "Is the Earth flat or  Round?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "aedbac1a-e5ed-42ed-8c6d-4f933503bcda"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "Unable to produce a structured verdict at this time.",
+    "truth_score": 50,
+    "investigation_id": "b74a45ae-faa5-41c9-9972-c8086b30e2ff"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "7024961d-c338-4773-82a9-024686f2a320"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "4dee417b-466b-4c26-8315-3c7a1bbcc478"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "53a97416-6d44-40a6-ac23-ea59b2f637bb"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "dbd83cbc-afa0-483c-b3fe-9c33299bafa6"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "2922a391-1df3-48cc-8c32-c24c293188ad"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 2,
+    "investigation_id": "8226c42d-6f4f-4057-bf94-e29d74a8db9d"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "af27b622-42db-4610-a0bd-8c96e997e941"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "85fca574-6de7-4bdb-a8ad-8f7469d91a55"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "61e64358-8686-4282-83b7-21e3ca44209d"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "f9a94f54-5bc8-4ce5-a534-4c241fe2e676"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "0e9f7bcc-8c94-4eed-9d00-f4cdb249abf1"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "dc4c1395-ff88-45b9-8aa4-50ed24c266a1"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "c3a3969c-58a6-4b73-a0fc-da99d4bba068"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "430a3e2d-016c-48ef-b989-e8904f237744"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "58fb862c-872f-4c91-bdaa-5db2f25b3f98"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Unable to produce a structured verdict within time limit.",
+    "truth_score": 50,
+    "investigation_id": "d86592cc-897c-4eee-9f2f-43b04eea1e5e"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 2,
+    "investigation_id": "892e8834-d069-4f3e-b36a-78f6b753239d"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "393de120-580c-4f73-98ec-98e5bc1e8c49"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "b7d002b6-9591-46bb-93e8-58f7f417de96"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "679c47a8-09fe-445b-bf01-311c8924276e"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "33990aab-d5ba-48cf-8526-291c3541e432"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 2,
+    "investigation_id": "382adf4c-ca4e-486c-b16b-c1f8baa0d1be"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "361f219a-3eea-447d-afde-4263e6a39842"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "666b3f60-30ae-41be-9c97-c892d0b9ec66"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "88cfd193-d769-482b-a5e9-ead123f99eda"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "49a0649a-e0fc-4cb8-8f7a-f02d2ed6a604"
+  }
+]

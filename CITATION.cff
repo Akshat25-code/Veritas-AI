@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Veritas in academic work, please cite it using the metadata below."
+title: "Veritas: Multi-Agent Adversarial Truth Verification"
+version: "1.0.0"
+abstract: "Veritas orchestrates retrieval, critique, adjudication and adversarial stress-testing to produce structured truth assessments with fallback resilience."
+authors:
+  - name: "Veritas Contributors"
+license: "MIT"
+repository-code: "https://example.com/veritas"
+keywords: [agents, misinformation, truth-verification, ai, multi-agent]

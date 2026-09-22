@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TC001",
+    "title": "post investigate with valid claim returns_verdict_dossier",
+    "description": "Verify that POST /investigate with a valid claim query and optional parameters returns a 200 response containing investigation_id, composite_truth_score, verdict_classification, atomic propositions, citations, and bias analysis."
+  },
+  {
+    "id": "TC002",
+    "title": "post investigate with malformed_or_missing_query_returns_4xx_error",
+    "description": "Verify that POST /investigate with a malformed or missing query returns a 4xx error with a clear message explaining the request validation failure."
+  },
+  {
+    "id": "TC003",
+    "title": "post investigate claim_with_no_corroborating_evidence_returns_inconclusive_verdict",
+    "description": "Verify that POST /investigate with a claim lacking corroborating evidence returns a verdict indicating evidentiary void or inconclusive status along with uncertainty notes."
+  },
+  {
+    "id": "TC004",
+    "title": "get health_returns_status_ok_when_service_running",
+    "description": "Verify that GET /health returns a 200 response with {\"status\":\"ok\"} when the service is running normally."
+  },
+  {
+    "id": "TC005",
+    "title": "get health_returns_no_response_when_service_down",
+    "description": "Verify that GET /health returns no response or connection error indicating the service is down when the backend is unavailable."
+  },
+  {
+    "id": "TC006",
+    "title": "get metrics_returns_metrics_summary_when_telemetry_available",
+    "description": "Verify that GET /metrics returns a 200 response with total investigations, average truth score, and other metrics summary when telemetry data is available."
+  },
+  {
+    "id": "TC007",
+    "title": "get metrics_returns_error_or_empty_when_telemetry_unavailable",
+    "description": "Verify that GET /metrics returns a 5xx error or empty metrics response indicating retrieval failure when telemetry data is unavailable or the service is misconfigured."
+  }
+]

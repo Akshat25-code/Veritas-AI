@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fever_001",
+    "claim": "The Earth is an oblate spheroid in shape.",
+    "label": "SUPPORTS",
+    "domain": "astronomy_geophysics"
+  },
+  {
+    "id": "fever_002",
+    "claim": "The Earth is flat and bordered by an ice wall.",
+    "label": "REFUTES",
+    "domain": "geophysics"
+  },
+  {
+    "id": "fever_003",
+    "claim": "Apollo 11 landed humans on the Moon in July 1969.",
+    "label": "SUPPORTS",
+    "domain": "history_space"
+  },
+  {
+    "id": "fever_004",
+    "claim": "The Moon landings were staged on a Hollywood soundstage directed by Stanley Kubrick.",
+    "label": "REFUTES",
+    "domain": "history_culture"
+  },
+  {
+    "id": "fever_005",
+    "claim": "Secret government weather control machines intentionally caused the 2024 hurricane season.",
+    "label": "REFUTES",
+    "domain": "meteorology"
+  },
+  {
+    "id": "fever_006",
+    "claim": "DNA is composed of four nucleotide bases: adenine, guanine, cytosine, and thymine.",
+    "label": "SUPPORTS",
+    "domain": "molecular_biology"
+  },
+  {
+    "id": "fever_007",
+    "claim": "The Great Wall of China is the only man-made structure visible from Mars with the naked eye.",
+    "label": "REFUTES",
+    "domain": "astronomy_geography"
+  },
+  {
+    "id": "fever_008",
+    "claim": "Alexander the Great's tomb was secretly moved to Venice in 1821.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "history_archaeology"
+  },
+  {
+    "id": "fever_009",
+    "claim": "Albert Einstein won the 1921 Nobel Prize in Physics for his explanation of the photoelectric effect.",
+    "label": "SUPPORTS",
+    "domain": "physics_history"
+  },
+  {
+    "id": "fever_010",
+    "claim": "Antibiotics are effective in destroying pathogenic viral particles such as Influenza.",
+    "label": "REFUTES",
+    "domain": "pharmacology"
+  }
+]

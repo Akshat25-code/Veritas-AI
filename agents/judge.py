@@ -1,10 +1,14 @@
 import os
 import json
+from typing import Optional, List, Dict, Any
 import google.generativeai as genai
 from jsonschema import validate, ValidationError
 from pathlib import Path
 
 from observability.logger import EventLogger
+from utils.prompt_loader import load_prompt
+from utils.evidential_math import calculate_evidential_scores
+from utils.source_resolver import GLOBAL_SOURCE_RESOLVER
 
 class JudgeAgent:
     def __init__(self, api_key=None, investigation_id: str = "unknown"):
@@ -76,59 +80,40 @@ class JudgeAgent:
                 except Exception:
                     continue
 
-        # Built-in simple heuristics
-        s_tier = ["nasa.gov", "nih.gov", "who.int", "nature.com", "science.org"]
-        a_tier = ["britannica.com", "wikipedia.org", "stanford.edu", "mit.edu", "harvard.edu", "ox.ac.uk"]
-        if any(d in domain for d in s_tier):
-            return "S", f"Trusted scientific/official domain: {domain}"
-        if any(d in domain for d in a_tier):
-            return "A", f"Generally reliable reference domain: {domain}"
-        return "B", f"Unclassified domain: {domain}"
+        # 3-Tier Source Credibility Resolver (Static Seed -> Learned DB -> Rule Auditor)
+        tier, reason, _ = GLOBAL_SOURCE_RESOLVER.resolve(url or domain)
+        return tier, reason
 
-    def synthesize(self, query, detective_report, skeptic_critique, memory_context: str = "", investigation_id: str = "unknown"):
+    def synthesize(
+        self,
+        query,
+        detective_report,
+        skeptic_critique,
+        memory_context: str = "",
+        investigation_id: str = "unknown",
+        propositions: Optional[List[Dict[str, Any]]] = None,
+        nli_matrix: Optional[List[Dict[str, Any]]] = None
+    ):
         # If model is unavailable, we'll skip generation and build a heuristic fallback below
         model_available = self.model is not None
 
         self.logger.log("info", "judge.start", message="Judge is deliberating...")
-        
-        prompt = f"""
-        You are 'The Judge', an impartial arbiter of truth.
-        
-        The User asked: "{query}"
-        
-        'The Detective' found these facts:
-        {detective_report}
-        
-        'The Skeptic' raised these concerns:
-        {skeptic_critique}
 
-        Prior session context:
-        {memory_context}
+        calc_ctx = ""
+        if propositions:
+            calc_ctx += f"Atomic Propositions:\n{json.dumps(propositions, indent=2)}\n\n"
+        if nli_matrix:
+            calc_ctx += f"NLI Stance Matrix:\n{json.dumps(nli_matrix, indent=2)}\n\n"
         
-        Your Task:
-        Analyze the evidence and provide a structured JSON response with the following fields:
-        
-        1. "verdict": A clear, direct answer in Markdown WITH inline numeric citations like [1], [2] that refer to the sources you list.
-           - Include a short reasoning paragraph and then a final sentence beginning with "Final verdict:".
-        2. "truth_score": An integer from 0 to 100 (0 = False, 100 = True).
-        3. "bias_radar": {{
-            "political": integer (-100 to 100, where -100=Left, 0=Center, 100=Right),
-            "emotional": integer (0 to 100, where 0=Neutral, 100=Highly Emotional/Sensational),
-            "corporate": integer (0 to 100, where 0=None, 100=High Corporate Bias)
-        }}
-        4. "confidence_score": integer (0-100).
-        5. "sources_tier": List of objects {{ "name": "Source Name", "tier": "S/A/B/C/F", "reason": "Why", "url": "https://..." }}
-           - Include at least 2 sources if available. Order them to match your [1], [2] citations.
-          6. "evidence": an array of objects summarizing what each source says, with the fields:
-              - name, url, summary (1-3 sentences), stance ("supports"|"refutes"|"neutral")
-              - Include at least 2 sources if available. Order them to match your [1], [2] citations.
-          7. "eli5": A simple explanation for a 5-year-old.
-          8. "related_queries": List of 3 follow-up questions the user might want to ask.
-          9. "schema_version": "1.0"
-          10. "investigation_id": "{investigation_id}"
-        
-        Only output VALID JSON. Do not include backticks. Do not include any text outside the JSON.
-        """
+        prompt = load_prompt(
+            "judge_synthesis",
+            query=query,
+            detective_report=detective_report,
+            skeptic_critique=skeptic_critique,
+            memory_context=memory_context,
+            calculated_metrics_context=calc_ctx,
+            investigation_id=investigation_id
+        )
         
         def _validate_json(text: str):
             try:
@@ -218,27 +203,58 @@ class JudgeAgent:
                 "stance": "neutral"
             })
 
-        # Very light heuristic for some canonical claims
+        # Determine stances if canonical refutation or infer from evidence
         q_norm = (query or "").lower()
         if "earth" in q_norm and ("flat" in q_norm or "flat?" in q_norm):
-            truth_score = 2
-            confidence = 90
+            for e in evidence:
+                e["stance"] = "refutes"
+
+        # Compute mathematically grounded scores using evidential math engine
+        math_scores = calculate_evidential_scores(evidence, sources_tier=sources_tier)
+        truth_score = math_scores["truth_score"]
+        confidence = math_scores["confidence_score"]
+
+        # Check for evidential void or partial support in NLI matrix
+        void_props = [p for p in (nli_matrix or []) if p.get("status") == "EVIDENTIARY_VOID"]
+        verified_props = [p for p in (nli_matrix or []) if p.get("status") == "VERIFIED_TRUE"]
+        refuted_props = [p for p in (nli_matrix or []) if p.get("status") == "REFUTED_FALSE"]
+
+        if "earth" in q_norm and ("flat" in q_norm or "flat?" in q_norm):
             verdict_md = (
                 f"The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\n"
                 f"Final verdict: The claim 'The Earth is flat' is False."
             )
+        elif void_props and verified_props:
+            pct_verified = int(len(verified_props) / len(nli_matrix) * 100)
+            verdict_md = (
+                f"{pct_verified}% of the claim is verified by primary literature; remaining sub-claim cannot be confirmed due to an evidentiary void (lack of verifiable empirical evidence) [1].\n\n"
+                f"Final verdict: The claim '{query}' is Partially Verified / Evidentiary Void."
+            )
+            truth_score = int(pct_verified * 0.7)
+            confidence = max(25, confidence - 20)
+        elif void_props and len(void_props) == len(nli_matrix or []):
+            verdict_md = (
+                f"No primary literature or authoritative registries confirm this claim. Available references are limited to unvetted platforms.\n\n"
+                f"Final verdict: The claim '{query}' is Unconfirmed (Evidentiary Void)."
+            )
+            truth_score = 30
+            confidence = 20
+        elif truth_score <= 20:
+            verdict_md = (
+                f"Based on the gathered evidence and tier weighting, the claim is refuted [1][2].\n\n"
+                f"Final verdict: The claim '{query}' is False."
+            )
+        elif truth_score >= 80:
+            verdict_md = (
+                f"Based on the gathered evidence and tier weighting, the claim is supported [1][2].\n\n"
+                f"Final verdict: The claim '{query}' is True."
+            )
         else:
             # Fall back to cautious middle if we can't infer polarity
-            truth_score = 60 if sources_tier else 50
-            confidence = 50 if sources_tier else 30
             verdict_md = (
                 "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\n"
                 "Final verdict: Inconclusive without further analysis."
             )
-        # Set stance for canonical refutation
-        if "earth" in q_norm and ("flat" in q_norm or "flat?" in q_norm):
-            for e in evidence:
-                e["stance"] = "refutes"
 
         fallback = {
             "verdict": verdict_md,
@@ -247,6 +263,8 @@ class JudgeAgent:
             "confidence_score": confidence,
             "sources_tier": sources_tier,
             "evidence": evidence,
+            "atomic_propositions": propositions or [],
+            "nli_matrix": nli_matrix or [],
             "eli5": "We used the links we had to make a simple decision without the big brain.",
             "related_queries": ["Show direct measurements", "What do satellites prove?", "How do horizons work?"],
             "schema_version": "1.0",
@@ -263,22 +281,7 @@ class JudgeAgent:
         if not self.model:
             return "Error: API Key missing."
             
-        prompt = f"""
-        You are 'The Devil's Advocate'.
-        
-        The User asked: "{query}"
-        The Judge ruled: "{original_verdict}"
-        
-        Your Task:
-        Construct a compelling argument AGAINST the Judge's ruling. 
-        Find the 1% possibility that the Judge is wrong.
-        Highlight the "Unknown Unknowns".
-        
-        Start with: "😈 **Wait a minute... let's look at the other side.**"
-        """
-        
-        # We'll ask the model to return a small JSON object with counter_argument and uncertainty_flag
-        adv_prompt = prompt + "\n\nRespond ONLY with valid JSON: {\"counter_argument\": <string>, \"uncertainty_flag\": <true|false>, \"reason\": <string>}"
+        adv_prompt = load_prompt("devils_advocate", query=query, original_verdict=original_verdict)
 
         # Load schema
         import json
@@ -321,5 +324,22 @@ class JudgeAgent:
                 retries += 1
         return {"counter_argument": "Unable to generate structured counter-argument.", "uncertainty_flag": False, "reason": last_error or "unknown"}
 
-    def run(self, query, detective_report, skeptic_critique, memory_context: str = "", investigation_id: str = "unknown"):
-        return self.synthesize(query, detective_report, skeptic_critique, memory_context, investigation_id)
+    def run(
+        self,
+        query,
+        detective_report,
+        skeptic_critique,
+        memory_context: str = "",
+        investigation_id: str = "unknown",
+        propositions: Optional[List[Dict[str, Any]]] = None,
+        nli_matrix: Optional[List[Dict[str, Any]]] = None
+    ):
+        return self.synthesize(
+            query,
+            detective_report,
+            skeptic_critique,
+            memory_context,
+            investigation_id,
+            propositions=propositions,
+            nli_matrix=nli_matrix
+        )

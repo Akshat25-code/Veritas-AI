@@ -132,9 +132,13 @@ All core runtime dependencies pinned in `requirements.txt` (consider locking to 
 - Average stage latency (detective vs skeptic vs judge)
 Future: export to Prometheus or OpenTelemetry backend.
 
-## 📁 Artifacts
+## 📁 Artifacts & Specifications
 | File | Purpose |
 |------|---------|
+| [`PRD.md`](./PRD.md) | **Veritas 2.0 Product Requirements**: Architecture, agents, math scoring equations, and output schemas |
+| [`ROADMAP.md`](./ROADMAP.md) | **Master Transformation Roadmap**: Phases 1–7 to achieve a 10/10 research project |
+| [`DECISIONS.md`](./DECISIONS.md) | **Architectural Decisions Log**: Historical trade-offs, live constraints, and post-mortems |
+| [`docs/LIFTMATE_ARCHITECTURAL_LESSONS.md`](./docs/LIFTMATE_ARCHITECTURAL_LESSONS.md) | Production agentic patterns and anti-hallucination lessons from `strava-trainer` |
 | `KAGGLE_WRITEUP_OUTLINE.md` | Full draft submission narrative |
 | `evaluation/benchmarks_results_clean.json` | Benchmark summary |
 | `docs/SCREENSHOTS.md` | Screenshot capture plan |

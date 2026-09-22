@@ -25,12 +25,34 @@ with st.sidebar:
     st.markdown(ThemeManager.apply_theme("Veritas Pro"), unsafe_allow_html=True)
     
     st.markdown("---")
-    api_key = st.text_input("API Key", type="password", placeholder="sk-...")
-    if not api_key:
-        env_key = os.getenv("GEMINI_API_KEY")
-        if env_key:
-            api_key = env_key
-            st.caption("✅ Key active from environment")
+    from utils.byok import mask_key, validate_gemini_key, save_key_to_env, get_active_byok
+
+    if "byok_key" not in st.session_state:
+        st.session_state.byok_key = os.getenv("GEMINI_API_KEY", "")
+
+    st.markdown("#### 🔑 Bring Your Own Key (BYOK)")
+    key_input = st.text_input("Gemini API Key", value=st.session_state.byok_key, type="password", placeholder="AIzaSy...")
+
+    col_v, col_s = st.columns(2)
+    if col_v.button("Validate Key", key="btn_val_app"):
+        ok, msg, _ = validate_gemini_key(key_input)
+        if ok:
+            st.session_state.byok_key = key_input
+            st.success("✅ Key valid!")
+        else:
+            st.error(f"❌ {msg}")
+
+    if col_s.button("Save .env", key="btn_save_app"):
+        if key_input:
+            save_key_to_env(key_input)
+            st.session_state.byok_key = key_input
+            st.success("💾 Saved!")
+
+    effective_key, key_src = get_active_byok(key_input or st.session_state.byok_key)
+    if effective_key:
+        st.caption(f"🟢 Active: `{mask_key(effective_key)}` ({key_src})")
+    else:
+        st.caption("⚪ Offline Deterministic Mode")
     
     st.markdown("---")
     st.caption("SYSTEM STATUS")
@@ -100,55 +122,39 @@ if prompt := st.chat_input("Search..."):
     st.markdown(f'<div class="user-msg">{prompt}</div>', unsafe_allow_html=True)
 
     # 2. Run Agents
-    if not api_key:
-        st.error("API Key Required.")
-    else:
-        with st.chat_message("assistant"): # Use standard container for loading state
-            message_placeholder = st.empty()
+    with st.chat_message("assistant"): # Use standard container for loading state
+        message_placeholder = st.empty()
+        
+        try:
+            update_status("Detective", "working")
+            message_placeholder.markdown("Deconstructing & Grounding in Primary Literature...")
             
-            try:
-                # --- STEP 1: DETECTIVE ---
-                update_status("Detective", "working")
-                message_placeholder.markdown("Searching...")
-                
-                detective = DetectiveAgent()
-                detective_report = detective.run(prompt)
+            from orchestrator import Orchestrator
+            orch = Orchestrator()
+            out = orch.run(prompt, api_key=effective_key)
                 
                 update_status("Detective", "done")
-                
-                # --- STEP 2: SKEPTIC ---
-                update_status("Skeptic", "working")
-                message_placeholder.markdown("Analyzing...")
-                
-                skeptic = SkepticAgent(api_key)
-                skeptic_critique = skeptic.run(detective_report)
-                
                 update_status("Skeptic", "done")
-                
-                # --- STEP 3: JUDGE ---
-                update_status("Judge", "working")
-                message_placeholder.markdown("Synthesizing...")
-                
-                judge = JudgeAgent(api_key)
-                json_response = judge.run(prompt, detective_report, skeptic_critique)
-                
-                try:
-                    verdict_data = json.loads(json_response)
-                except json.JSONDecodeError:
-                    cleaned_json = json_response.replace("```json", "").replace("```", "")
-                    verdict_data = json.loads(cleaned_json)
-                
                 update_status("Judge", "done")
+                
+                verdict_data = out.get("verdict") or {}
+                if isinstance(verdict_data, str):
+                    try:
+                        verdict_data = json.loads(verdict_data)
+                    except Exception:
+                        verdict_data = {}
                 
                 # --- FINAL DISPLAY ---
                 message_placeholder.empty()
                 
-                # Construct the final HTML output
-                final_html = f"""
-                ### Verdict
-                {verdict_data.get("verdict", "No verdict.")}
-                """
-                st.markdown(final_html)
+                # Evidentiary Void Banner
+                nli_matrix = out.get("nli_matrix", [])
+                void_props = [p for p in nli_matrix if p.get("status") == "EVIDENTIARY_VOID"]
+                if void_props:
+                    st.markdown(Visualizer.render_evidentiary_void_banner(void_props), unsafe_allow_html=True)
+
+                # Final Markdown Output
+                st.markdown(f"### Verdict\n{verdict_data.get('verdict', 'No verdict.')}")
                 
                 # Visuals Container
                 with st.container():
@@ -158,10 +164,28 @@ if prompt := st.chat_input("Search..."):
                     with col2:
                         st.plotly_chart(Visualizer.plot_bias_radar(verdict_data.get("bias_radar", {})), use_container_width=True)
 
+                # Atomic Propositions & NLI
+                propositions = out.get("propositions", [])
+                if propositions:
+                    st.markdown("#### 🔬 Atomic Propositions")
+                    nli_map = {item.get("proposition_id"): item for item in nli_matrix}
+                    for p in propositions:
+                        st.markdown(Visualizer.render_proposition_card(p, nli_map.get(p.get("id"))), unsafe_allow_html=True)
+
+                # Specialists
+                specialists = out.get("specialists", [])
+                if specialists:
+                    with st.expander("🎓 Consulted Domain Specialists"):
+                        st.markdown(Visualizer.render_specialist_cards(specialists), unsafe_allow_html=True)
+
                 # Sources
-                st.markdown("#### Sources")
+                st.markdown("#### 📚 Grounded Sources")
                 for s in verdict_data.get("sources_tier", []):
-                    st.markdown(f"- **{s.get('name', 'Unknown')}** ({s.get('tier', '?')}): {s.get('reason', '')}")
+                    badge = Visualizer.render_source_tier_badge(s.get("tier", "C"))
+                    name = s.get("name", "Unknown")
+                    url = s.get("url", "")
+                    link = f"[{name}]({url})" if url and url != "#" else f"**{name}**"
+                    st.markdown(f"{badge} &nbsp; {link}: {s.get('reason', '')}", unsafe_allow_html=True)
 
                 # Actions
                 st.markdown("---")

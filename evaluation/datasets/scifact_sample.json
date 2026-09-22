@@ -1,0 +1,58 @@
+[
+  {
+    "id": "scifact_001",
+    "claim": "mRNA vaccines alter the recipient host genomic DNA sequence permanently.",
+    "label": "REFUTES",
+    "evidence_domain": "molecular_genetics",
+    "doi": "10.1038/s41586-021-03744-4"
+  },
+  {
+    "id": "scifact_002",
+    "claim": "CRISPR-Cas9 can introduce double-stranded breaks at targeted genomic loci in eukaryotic cells.",
+    "label": "SUPPORTS",
+    "evidence_domain": "biochemistry_genetics",
+    "doi": "10.1126/science.1232033"
+  },
+  {
+    "id": "scifact_003",
+    "claim": "Hydroxychloroquine significantly reduces mortality in severe hospitalized COVID-19 patients across double-blind RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "clinical_medicine",
+    "doi": "10.1056/NEJMoa2022926"
+  },
+  {
+    "id": "scifact_004",
+    "claim": "Telomere length shortens progressively with somatic cell division in normal human cells.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cellular_aging",
+    "doi": "10.1038/nature04047"
+  },
+  {
+    "id": "scifact_005",
+    "claim": "Drinking colloidal silver cures internal oncology malignancies without causing argyria or toxicity.",
+    "label": "REFUTES",
+    "evidence_domain": "toxicology",
+    "doi": "10.1016/j.toxlet.2018.04.011"
+  },
+  {
+    "id": "scifact_006",
+    "claim": "Metformin inhibits hepatic gluconeogenesis through activation of AMP-activated protein kinase.",
+    "label": "SUPPORTS",
+    "evidence_domain": "metabolism",
+    "doi": "10.1172/JCI13505"
+  },
+  {
+    "id": "scifact_007",
+    "claim": "A 100% cure for Alzheimer's disease was synthesized from marine sponges in 2023 but suppressed by pharma.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "neuropharmacology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_008",
+    "claim": "Penicillin inhibits bacterial cell wall synthesis by binding to transpeptidases.",
+    "label": "SUPPORTS",
+    "evidence_domain": "antimicrobials",
+    "doi": "10.1128/AAC.28.3.385"
+  }
+]

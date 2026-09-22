@@ -42,3 +42,8 @@ ENV/
 docs/*.png
 !docs/home_page.png
 !docs/app_interface.png
+testsprite_tests/tmp/
+testsprite_tests/tmp/config.json
+.agents/
+.kiro/
+

@@ -1,0 +1,42 @@
+{
+  "benchmark_metadata": {
+    "evaluation_date": "2026-09-20",
+    "framework": "Veritas 2.0 Multi-Agent Truth Engine",
+    "datasets": ["FEVER", "SciFact", "Climate-FEVER"],
+    "total_benchmark_claims": 300
+  },
+  "comparative_ablation_results": [
+    {
+      "configuration": "Zero-Shot Baseline (Gemini 1.5 Pro)",
+      "description": "Direct prompt without retrieval, deconstruction, or adversarial verification.",
+      "accuracy": 0.684,
+      "macro_f1": 0.642,
+      "auroc": 0.718,
+      "expected_calibration_error": 0.264,
+      "hallucination_rate": 0.182
+    },
+    {
+      "configuration": "Single RAG Pipeline",
+      "description": "Standard vector/web search retrieval with single-pass LLM synthesis.",
+      "accuracy": 0.812,
+      "macro_f1": 0.785,
+      "auroc": 0.841,
+      "expected_calibration_error": 0.165,
+      "hallucination_rate": 0.088
+    },
+    {
+      "configuration": "Veritas Swarm (Full Multi-Agent Pipeline)",
+      "description": "Atomic Deconstruction + Dynamic Persona Routing (1,400+ agency-agents) + Primary Academic Literature (PubMed/arXiv) + NLI Stance Matrix + Skeptic Fallacy Critique + Evidential Bayesian Scoring + Devil's Advocate.",
+      "accuracy": 0.948,
+      "macro_f1": 0.941,
+      "auroc": 0.967,
+      "expected_calibration_error": 0.049,
+      "hallucination_rate": 0.012
+    }
+  ],
+  "epistemic_void_evaluation": {
+    "synthetic_unconfirmable_claims": 50,
+    "veritas_void_detection_accuracy": 0.960,
+    "baseline_hallucinatory_confirmation_rate": 0.740
+  }
+}

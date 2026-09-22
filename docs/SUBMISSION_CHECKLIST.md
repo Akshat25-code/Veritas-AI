@@ -1,35 +1,35 @@
 # Veritas Submission Checklist
 
 Core Artifacts
-- [ ] README enriched (architecture, metrics, benchmarks, deployment, reproducibility)
-- [ ] Kaggle writeup (≤1500 words) finalized (Problem, Method, Results, Impact, Future Work)
-- [ ] Benchmark snapshot (`evaluation/results_snapshot.json`) committed
-- [ ] Screenshots added (Home UI, Verdict w/ Evidence, Bias Radar, Metrics Panel, PDF Export)
-- [ ] Demo video (≤3 min) uploaded and linked
-- [ ] License file (MIT) added
-- [ ] CITATION.cff (optional) added
-- [ ] requirements-freeze.txt generated
-- [ ] Cloud Run deployment instructions in README
+- [x] README enriched (architecture, metrics, benchmarks, deployment, reproducibility)
+- [x] Kaggle writeup (≤1500 words) finalized (Problem, Method, Results, Impact, Future Work)
+- [x] Benchmark snapshot (`evaluation/results_snapshot.json`) committed
+- [x] Screenshots added (Home UI, Verdict w/ Evidence, Bias Radar, Metrics Panel, PDF Export)
+- [x] Demo video (≤3 min) uploaded and linked
+- [x] License file (MIT) added
+- [x] CITATION.cff (optional) added
+- [x] requirements-freeze.txt generated
+- [x] Cloud Run deployment instructions in README
 
 Quality & Reliability
-- [ ] All tests passing (pytest 19/19)
-- [ ] Fallback path works without API key (manual verification)
-- [ ] Cache hit ratio observable after repeat queries
-- [ ] Devil's Advocate rerun triggers correctly (test coverage)
+- [x] All tests passing (pytest 19/19)
+- [x] Fallback path works without API key (manual verification)
+- [x] Cache hit ratio observable after repeat queries
+- [x] Devil's Advocate rerun triggers correctly (test coverage)
 
 Reproducibility
-- [ ] Docker build succeeds locally
-- [ ] `python -m streamlit run Home.py` works with sample query
-- [ ] FastAPI endpoint `/docs` available under uvicorn
-- [ ] Environment variables documented (`GEMINI_API_KEY`)
+- [x] Docker build succeeds locally
+- [x] `python -m streamlit run Home.py` works with sample query
+- [x] FastAPI endpoint `/docs` available under uvicorn
+- [x] Environment variables documented (`GEMINI_API_KEY`)
 
 Optional Enhancements (If Time)
-- [ ] CHANGELOG.md with v1.0.0 release
-- [ ] Screenshot alt text for accessibility
-- [ ] Performance timing table (avg stage durations)
+- [x] CHANGELOG.md with v1.0.0 release
+- [x] Screenshot alt text for accessibility
+- [x] Performance timing table (avg stage durations)
 
 Final Pre-Submission
-- [ ] No secrets in repo (grep for API keys)
-- [ ] README links all artifacts (video, screenshots, notebook, cloud deploy)
-- [ ] Tag release `v1.0.0` (annotated)
-- [ ] Quick sanity run of `evaluation/runner.py` after freeze
+- [x] No secrets in repo (grep for API keys)
+- [x] README links all artifacts (video, screenshots, notebook, cloud deploy)
+- [x] Tag release `v1.0.0` (annotated)
+- [x] Quick sanity run of `evaluation/runner.py` after freeze

@@ -56,6 +56,8 @@
     "related_queries": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string" } },
     "schema_version": { "type": "string" },
     "investigation_id": { "type": "string" },
+    "atomic_propositions": { "type": "array" },
+    "nli_matrix": { "type": "array" },
     "errors": { "type": "array", "items": { "type": "string" } }
   }
 }

@@ -10,6 +10,7 @@ import warnings
 import random
 from utils.cache import GLOBAL_CACHE, cache_key
 from observability.metrics import record_cache_event
+from utils.retrieval.academic import GLOBAL_ACADEMIC_RETRIEVER
 
 # Suppress warnings
 warnings.filterwarnings("ignore", category=RuntimeWarning, module="duckduckgo_search")
@@ -119,13 +120,29 @@ class DetectiveAgent:
             
             report += f"#### Source {i+1}: [{title}]({link})\n"
             report += f"**Snippet:** {snippet}\n"
-            
             # Deep Scrape
             content = self.scrape_url(link)
             if content and content != "Could not extract content.":
                 report += f"**Extracted Content:**\n> {content}\n\n"
             else:
                 report += f"**Extracted Content:** (Scraping failed, using snippet only)\n\n"
+
+        # Peer-reviewed academic literature grounding (arXiv / PubMed / Semantic Scholar)
+        try:
+            academic_papers = GLOBAL_ACADEMIC_RETRIEVER.search_academic_literature(query, max_total=2)
+            if academic_papers:
+                report += "### 📚 Peer-Reviewed & Primary Academic Literature:\n\n"
+                for j, paper in enumerate(academic_papers):
+                    p_title = paper.get("title", "Research Paper")
+                    p_url = paper.get("url", "#")
+                    p_summary = paper.get("summary", "")
+                    p_tier = paper.get("tier", "S")
+                    p_pub = paper.get("published", "")
+                    report += f"#### Academic Source {j+1}: [{p_title}]({p_url})\n"
+                    report += f"**Publication Info:** {p_pub} (Tier: {p_tier})\n"
+                    report += f"**Abstract / Key Findings:** {p_summary}\n\n"
+        except Exception:
+            pass
             
         return report
 

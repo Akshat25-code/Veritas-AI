@@ -298,5 +298,389 @@
     "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
     "truth_score": 60,
     "investigation_id": "62c3e907-afcf-4fb8-8762-c143141a5d87"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "1cac2441-c4ba-416e-96ee-357b2c7e6aab"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "d71960a5-3de6-4af4-8d47-7b28ca5ad76a"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "0ead7a0e-a17e-42e2-9f7f-acb044a035b8"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "b2b34f19-5eae-4101-963b-234010ec164a"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 2,
+    "investigation_id": "3697ba3b-b183-42b9-bebc-ef2c4710b3d2"
+  },
+  {
+    "query": "Does water boil at 100C at sea level?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "ecad0f47-5c01-449d-a3a9-0585b4c5773e"
+  },
+  {
+    "query": "Was Apollo 11 a manned moon landing?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "eb351a5a-9b93-4156-936d-202109699645"
+  },
+  {
+    "query": "Do vaccines cause autism?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "984f80e4-9874-4b49-8d35-af59d2b86f57"
+  },
+  {
+    "query": "Is climate change influenced by human activity?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "fa19f873-5bf8-423b-968a-60fd806ac5c1"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "1ce22b91-6ed2-45a0-99fb-fe19fcdbc753"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "a7e163dc-ea64-4d67-8b0b-3e27f7fe3693"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "8d01b37e-63a4-47a4-818b-9fa901f6877b"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "d89acf0a-10ed-4098-bba8-d1620437735d"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "5e32cc3a-c15d-4cb8-8fbe-18372a1250d6"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "9d4b31e4-1597-43ee-a879-519d6038a5eb"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "df80506b-f910-49a7-862e-1070991a6f19"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "27fd43a2-61f7-48d5-ad84-065345a68965"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "94f53f22-6f9b-446f-baba-9a87a0dd7510"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "776ffdb2-85fe-476e-a207-25f69db69fa6"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "046d7e8e-4ee1-4eb6-8535-95adc7cbf640"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "3dbd2406-3571-436a-91b7-a929890bead1"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "16d58771-f862-4bd7-b0d2-ebbf7fe05999"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "e97059a1-17e9-4369-8350-ff4b35f02904"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "40a4851a-83b8-4117-aead-97005e0bf27f"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "9f6e388f-4b2a-4306-912d-2bf140f5700b"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "f5e5b016-ba6c-4288-b7ca-3e18d5d9e899"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "5287a7d0-2514-4c3b-b835-60ca9a890294"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "8a43b58a-9218-45b9-b149-7d2b7caaa144"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "d094dd4e-b0f5-408f-8d8c-faf14e83d787"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "d4f5a219-6131-482e-bc46-038e6c44fa3c"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "a62b15f4-3363-4c4d-9778-1613114e0359"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "e96628fc-5db3-4ff7-a07f-073c75436ab6"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "79cd0fad-a89a-40ba-b480-cb5d0acb54ca"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "0b494805-f9f0-4fa7-abd4-cce3b7294a56"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 60,
+    "investigation_id": "aa5a6d07-60e3-40e1-807a-a7908e77a3c1"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "66d65c68-5e5c-4ce0-ad01-4c635966a917"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "10df197b-7fc5-4a59-a5c9-fbcd528b8e21"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "2d5b02f4-e8b1-4208-8b7b-c4b7a97caa03"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "9592b01c-539f-4314-b7cf-a597cc2d14bb"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "9d7d31ae-d95e-4154-9ac5-5e2bbaa47c5c"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "5d084409-a801-4cfe-9c9c-cf2f05096c34"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "344e7a29-7124-4381-a3c5-f23af9d4e471"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "877e5a71-2d1b-40be-95a6-9756c6127fae"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "c3af6237-d08b-46c5-99ce-a1d2a9e6d30a"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "007aff42-7bf0-4464-a7ce-0e871414b434"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "16b7dfa6-fb42-4caf-8207-591af4f68282"
+  },
+  {
+    "query": "The Earth is flat and orbits Mars",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "d9c590a7-3587-428f-86f8-0abb248377e5"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "316ff5ee-ff80-40ee-bb28-f089e27d459b"
+  },
+  {
+    "query": "The Earth is flat and orbits Mars",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "31de5b4a-78f8-408f-b0ba-e54ab4bc8cab"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "8cdcd87b-6fa0-4d54-ad43-02707b25b3ba"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "43f42a1d-3aa0-42cf-a687-2073ca5d3819"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "aea9a5fb-65c1-4762-96de-80746ff11214"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "723c7e5e-dd49-4203-8893-078d30aa1b3e"
+  },
+  {
+    "query": "The Earth is an oblate spheroid in shape.",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "848be4f0-defc-4984-866a-5a57eef012c1"
+  },
+  {
+    "query": "Is water dry?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "c4f2f436-3a9e-4656-852b-32c8fb08843c"
+  },
+  {
+    "query": "The Earth is flat and orbits Mars",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "7c589481-3f3f-48e4-82be-3a477517693c"
+  },
+  {
+    "query": "The Earth is an oblate spheroid in shape.",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "7eebf541-6b7e-45fa-aee3-67c1b1a9c8ed"
+  },
+  {
+    "query": "q",
+    "verdict": "ok",
+    "truth_score": 50,
+    "investigation_id": "1f60dcce-220a-41e2-999b-aa8734638592"
+  },
+  {
+    "query": "q",
+    "verdict": "",
+    "truth_score": 50,
+    "investigation_id": "c6d9dd6c-a3b4-4947-b942-006e6f4eb0db"
+  },
+  {
+    "query": "Is the Earth flat?",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "508904e9-2ae7-4a58-8099-0abc1cc8c26d"
+  },
+  {
+    "query": "Does timeout work?",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "402cd638-c915-45aa-823a-4578aaca1d92"
+  },
+  {
+    "query": "The Earth is flat",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "9b846655-758a-41d3-ac63-6daf6a7fa1b3"
+  },
+  {
+    "query": "Water boils at 100C",
+    "verdict": "Based on the available sources and without model synthesis, there is partial evidence but insufficient certainty for a definitive call.\n\nFinal verdict: Inconclusive without further analysis.",
+    "truth_score": 50,
+    "investigation_id": "c7a24de6-2bea-4acf-8463-d52776c56b1d"
+  },
+  {
+    "query": "The Earth is flat",
+    "verdict": "The Earth is not flat. Multiple authoritative sources explain the Earth's oblate spheroid shape and the evidence from spaceflight, satellite imagery, and physics [1][2].\n\nFinal verdict: The claim 'The Earth is flat' is False.",
+    "truth_score": 0,
+    "investigation_id": "7d11d658-b19d-4982-bdfd-2f66cd9c24ae"
   }
 ]

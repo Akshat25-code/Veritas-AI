@@ -3,6 +3,7 @@ import json
 import google.generativeai as genai
 from jsonschema import validate, ValidationError
 from pathlib import Path
+from utils.prompt_loader import load_prompt
 
 class SkepticAgent:
     def __init__(self, api_key=None):
@@ -36,21 +37,7 @@ class SkepticAgent:
         except Exception:
             skeptic_schema = None
 
-        prompt = f"""
-        You are 'The Skeptic', a rigorous fact-checker.
-
-        Analyze the following 'Detective' report and produce ONLY VALID JSON with fields:
-        - summary: string
-        - biases: array[string]
-        - fallacies: array[string]
-        - missing_context: array[string]
-        - source_reliability: array[{{source:string, rating:"High|Medium|Low", reason:string}}]
-        - coverage_score: integer 0-100
-        - schema_version: "1.0"
-
-        Detective report:
-        {detective_report}
-        """
+        prompt = load_prompt("skeptic_critique", detective_report=detective_report)
 
         def _validate_json(text: str):
             try:

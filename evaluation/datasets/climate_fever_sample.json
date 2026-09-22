@@ -1,0 +1,38 @@
+[
+  {
+    "id": "climate_001",
+    "claim": "Atmospheric concentrations of carbon dioxide have exceeded 410 parts per million due to anthropogenic fossil fuel combustion.",
+    "label": "SUPPORTS",
+    "domain": "climatology"
+  },
+  {
+    "id": "climate_002",
+    "claim": "Global average surface temperature warming since 1950 is primarily driven by changes in solar irradiance rather than greenhouse gases.",
+    "label": "REFUTES",
+    "domain": "solar_physics_climatology"
+  },
+  {
+    "id": "climate_003",
+    "claim": "Arctic sea ice extent has exhibited a statistically significant downward trend over the satellite observation era.",
+    "label": "SUPPORTS",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_004",
+    "claim": "Volcanoes emit more carbon dioxide per annum into the atmosphere than all human industrial activity combined.",
+    "label": "REFUTES",
+    "domain": "volcanology_geochemistry"
+  },
+  {
+    "id": "climate_005",
+    "claim": "The United Nations officially declared that polar bears will become totally extinct by December 2022.",
+    "label": "REFUTES",
+    "domain": "conservation_biology"
+  },
+  {
+    "id": "climate_006",
+    "claim": "An undisclosed underground volcanic eruption under Lake Baikal will trigger the next ice age in 2031.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "paleoclimatology"
+  }
+]

@@ -27,7 +27,7 @@ class SkepticAgent:
                 "schema_version": "1.0"
             })
 
-        print("🤨 Skeptic is analyzing the findings…")
+        print("[Skeptic] analyzing the findings...", flush=True)
 
         # Load schema
         try:

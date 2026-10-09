@@ -1,16 +1,21 @@
-streamlit
-google-generativeai
-ddgs
-python-dotenv
-plotly
-fpdf
-gTTS
-beautifulsoup4
-requests
-pytest
-jsonschema
-fastapi
-uvicorn
-opentelemetry-api
-opentelemetry-sdk
-opentelemetry-exporter-google-cloud
+streamlit>=1.32,<2
+google-generativeai>=0.8,<1
+ddgs>=9.0,<10
+python-dotenv>=1.0,<2
+plotly>=5.22,<6
+fpdf>=1.7,<2
+gTTS>=2.5,<3
+beautifulsoup4>=4.12,<5
+requests>=2.31,<3
+pytest>=8.0,<9
+jsonschema>=4.21,<5
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+openai>=1.30,<2
+anthropic>=0.40,<1
+opentelemetry-api>=1.24,<2
+opentelemetry-sdk>=1.24,<2
+opentelemetry-exporter-otlp>=1.24,<2
+opentelemetry-exporter-google-cloud>=0.1; python_version < "3.13"
+faiss-cpu>=1.8; platform_machine != "armv7l"
+numpy>=1.26,<3

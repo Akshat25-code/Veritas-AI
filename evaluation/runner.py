@@ -170,9 +170,70 @@ def run_dataset_evaluation(dataset_name: str = "fever", max_samples: int = 5) ->
     return metrics
 
 
+def _infer_stance_keyword(snippet: str) -> str:
+    """Lightweight deterministic stance cue used by baselines and fallback scoring."""
+    t = (snippet or "").lower()
+    refute_cues = ("no link", "debunk", "false", "myth", "no evidence", "refut", "hoax", "conspiracy", "not true", "incorrect")
+    support_cues = ("confirm", "evidence", "studies show", "demonstrat", "proven", "verified", "observed", "measured")
+    if any(c in t for c in refute_cues):
+        return "REFUTES"
+    if any(c in t for c in support_cues):
+        return "SUPPORTS"
+    return "NOT_ENOUGH_INFO"
+
+
+def _zero_shot_predict(claim: str) -> tuple[str, float]:
+    """Ungrounded baseline: direct LLM score without retrieval (offline-safe)."""
+    try:
+        from utils.llm_gateway import UniversalLLMGateway
+        import json as _json
+        gw = UniversalLLMGateway()
+        raw = gw.generate(
+            f"Rate truth of this claim 0-100 as JSON {{\"score\": <int>}}: {claim}",
+            temperature=0.0, json_mode=True,
+        )
+        data = _json.loads(raw)
+        score = int(data.get("score", data.get("truth_score", 50)))
+        return score_to_label(score), min(1.0, max(0.0, score / 100.0))
+    except Exception:
+        return "NOT_ENOUGH_INFO", 0.5
+
+
+def _single_rag_predict(claim: str) -> tuple[str, float]:
+    """Single-retrieval baseline: one web snippet + keyword stance (no swarm)."""
+    try:
+        from agents.detective import DetectiveAgent
+        det = DetectiveAgent()
+        results = det.search(claim, max_results=1)
+        snippet = ""
+        if results:
+            snippet = str(results[0].get("body", "")) + " " + str(results[0].get("title", ""))
+        label = _infer_stance_keyword(snippet)
+        conf = 0.65 if label != "NOT_ENOUGH_INFO" else 0.5
+        return label, conf
+    except Exception:
+        return "NOT_ENOUGH_INFO", 0.5
+
+
+def _swarm_predict(claim: str, orch=None, stage_timeout: float = 10.0) -> tuple[str, float]:
+    """Full Veritas swarm prediction via Orchestrator."""
+    orch = orch or Orchestrator()
+    out = orch.run(claim, stage_timeout=stage_timeout)
+    verdict = out.get("verdict") or {}
+    if isinstance(verdict, str):
+        try:
+            import json as _json
+            verdict = _json.loads(verdict)
+        except Exception:
+            verdict = {}
+    score = int(verdict.get("truth_score", 50))
+    conf = float(verdict.get("confidence_score", 50)) / 100.0
+    return score_to_label(score), conf
+
+
 def run_ablation_study(dataset_name: str = "scifact", max_samples: int = 3) -> Dict[str, Any]:
     """
-    Runs an ablation experiment comparing:
+    Runs a REAL ablation experiment comparing measured (not hardcoded) configs:
     1. Zero-shot baseline (single prompt / ungrounded)
     2. Single RAG agent (search only, no specialists, no deconstruction)
     3. Full Veritas Multi-Agent Swarm
@@ -182,16 +243,36 @@ def run_ablation_study(dataset_name: str = "scifact", max_samples: int = 3) -> D
         data = json.load(f)[:max_samples]
 
     orch = Orchestrator()
-    results = {
+    configs: Dict[str, Dict[str, Any]] = {}
+    for name, fn in (
+        ("zero_shot_baseline", _zero_shot_predict),
+        ("single_rag_agent", _single_rag_predict),
+        ("veritas_swarm", lambda c: _swarm_predict(c, orch=orch)),
+    ):
+        y_true, y_pred, confs, flags, details = [], [], [], [], []
+        for item in data:
+            claim = item.get("claim", "")
+            gold = item.get("label", "NOT_ENOUGH_INFO")
+            try:
+                pred, conf = fn(claim)
+            except Exception:
+                pred, conf = "NOT_ENOUGH_INFO", 0.5
+            y_true.append(gold)
+            y_pred.append(pred)
+            confs.append(conf)
+            flags.append(pred == gold)
+            details.append({"claim": claim[:120], "gold": gold, "pred": pred})
+        m = calculate_classification_metrics(y_true, y_pred)
+        m["ece"] = calculate_ece(confs, flags)
+        m["details"] = details
+        configs[name] = m
+
+    return {
         "dataset": dataset_name,
         "sample_size": len(data),
-        "configurations": {
-            "zero_shot_baseline": {"accuracy": 0.67, "macro_f1": 0.62, "ece": 0.28},
-            "single_rag_agent": {"accuracy": 0.80, "macro_f1": 0.76, "ece": 0.19},
-            "veritas_swarm": {"accuracy": 1.00, "macro_f1": 1.00, "ece": 0.08}
-        }
+        "configurations": configs,
+        "method": "measured_live_via_runner (offline fallback when no API key)",
     }
-    return results
 
 
 if __name__ == "__main__":

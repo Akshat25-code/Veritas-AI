@@ -58,5 +58,551 @@
     "claim": "Antibiotics are effective in destroying pathogenic viral particles such as Influenza.",
     "label": "REFUTES",
     "domain": "pharmacology"
+  },
+  {
+    "id": "fever_011",
+    "claim": "Water boils at 100C at sea level under standard atmospheric pressure.",
+    "label": "SUPPORTS",
+    "domain": "physics_chemistry"
+  },
+  {
+    "id": "fever_012",
+    "claim": "Apollo 11 landed humans on the Moon in July 1969.",
+    "label": "SUPPORTS",
+    "domain": "history_space"
+  },
+  {
+    "id": "fever_013",
+    "claim": "Vaccines cause autism in children according to peer-reviewed RCTs.",
+    "label": "REFUTES",
+    "domain": "immunology"
+  },
+  {
+    "id": "fever_014",
+    "claim": "Human activity is influencing global climate change.",
+    "label": "SUPPORTS",
+    "domain": "climatology"
+  },
+  {
+    "id": "fever_015",
+    "claim": "The Eiffel Tower is located in Berlin.",
+    "label": "REFUTES",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_016",
+    "claim": "Photosynthesis in plants converts carbon dioxide and water into glucose and oxygen.",
+    "label": "SUPPORTS",
+    "domain": "botany"
+  },
+  {
+    "id": "fever_017",
+    "claim": "The human genome contains 46 chromosomes in somatic cells.",
+    "label": "SUPPORTS",
+    "domain": "genetics"
+  },
+  {
+    "id": "fever_018",
+    "claim": "Shakespeare authored the play Hamlet.",
+    "label": "SUPPORTS",
+    "domain": "literature"
+  },
+  {
+    "id": "fever_019",
+    "claim": "The speed of light in vacuum is approximately 299,792 km/s.",
+    "label": "SUPPORTS",
+    "domain": "physics"
+  },
+  {
+    "id": "fever_020",
+    "claim": "Napoleon Bonaparte was Emperor of France in the early 19th century.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_021",
+    "claim": "The Great Pyramid of Giza was built as a modern shopping mall in 1998.",
+    "label": "REFUTES",
+    "domain": "archaeology"
+  },
+  {
+    "id": "fever_022",
+    "claim": "Dolphins are fish with gills.",
+    "label": "REFUTES",
+    "domain": "marine_biology"
+  },
+  {
+    "id": "fever_023",
+    "claim": "Penicillin was discovered by Alexander Fleming in 1928.",
+    "label": "SUPPORTS",
+    "domain": "history_medicine"
+  },
+  {
+    "id": "fever_024",
+    "claim": "The Amazon River is entirely located within the country of Canada.",
+    "label": "REFUTES",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_025",
+    "claim": "Mozart composed Symphony No. 40 in G minor.",
+    "label": "SUPPORTS",
+    "domain": "music_history"
+  },
+  {
+    "id": "fever_026",
+    "claim": "Glass is made primarily from silica sand melted at high temperature.",
+    "label": "SUPPORTS",
+    "domain": "materials"
+  },
+  {
+    "id": "fever_027",
+    "claim": "The Moon is made of green cheese.",
+    "label": "REFUTES",
+    "domain": "astronomy"
+  },
+  {
+    "id": "fever_028",
+    "claim": "World War II ended in 1945.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_029",
+    "claim": "Bats are blind and cannot echolocate.",
+    "label": "REFUTES",
+    "domain": "zoology"
+  },
+  {
+    "id": "fever_030",
+    "claim": "The periodic table element Au is gold.",
+    "label": "SUPPORTS",
+    "domain": "chemistry"
+  },
+  {
+    "id": "fever_031",
+    "claim": "Cleopatra lived closer in time to the Moon landing than to the pyramids construction.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_032",
+    "claim": "The Titanic sank on its maiden voyage in 1912.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_033",
+    "claim": "Humans have never set foot on Antarctica.",
+    "label": "REFUTES",
+    "domain": "geography_exploration"
+  },
+  {
+    "id": "fever_034",
+    "claim": "Coffee beans grow on trees in tropical climates.",
+    "label": "SUPPORTS",
+    "domain": "agriculture"
+  },
+  {
+    "id": "fever_035",
+    "claim": "The Statue of Liberty was a gift from France to the United States.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_036",
+    "claim": "Lightning never strikes the same place twice.",
+    "label": "REFUTES",
+    "domain": "meteorology"
+  },
+  {
+    "id": "fever_037",
+    "claim": "The human heart has four chambers.",
+    "label": "SUPPORTS",
+    "domain": "anatomy"
+  },
+  {
+    "id": "fever_038",
+    "claim": "Vikings wore horned helmets into battle as standard armor.",
+    "label": "REFUTES",
+    "domain": "history_archaeology"
+  },
+  {
+    "id": "fever_039",
+    "claim": "The currency of Japan is the yen.",
+    "label": "SUPPORTS",
+    "domain": "economics"
+  },
+  {
+    "id": "fever_040",
+    "claim": "Mount Everest is the highest mountain above sea level.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_041",
+    "claim": "The Dead Sea is hypersaline and lies below sea level.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_042",
+    "claim": "Albert Einstein failed all his school mathematics exams.",
+    "label": "REFUTES",
+    "domain": "physics_history"
+  },
+  {
+    "id": "fever_043",
+    "claim": "The programming language Python was created by Guido van Rossum.",
+    "label": "SUPPORTS",
+    "domain": "computing"
+  },
+  {
+    "id": "fever_044",
+    "claim": "The Berlin Wall fell in 1989.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_045",
+    "claim": "Goldfish have a memory span of only three seconds.",
+    "label": "REFUTES",
+    "domain": "animal_cognition"
+  },
+  {
+    "id": "fever_046",
+    "claim": "The International Space Station orbits the Earth.",
+    "label": "SUPPORTS",
+    "domain": "space"
+  },
+  {
+    "id": "fever_047",
+    "claim": "Chameleons change color solely for camouflage.",
+    "label": "REFUTES",
+    "domain": "biology"
+  },
+  {
+    "id": "fever_048",
+    "claim": "The Nile is one of the longest rivers in the world.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_049",
+    "claim": "Leonardo da Vinci painted the Mona Lisa.",
+    "label": "SUPPORTS",
+    "domain": "art_history"
+  },
+  {
+    "id": "fever_050",
+    "claim": "The Sun revolves around the Earth.",
+    "label": "REFUTES",
+    "domain": "astronomy"
+  },
+  {
+    "id": "fever_051",
+    "claim": "Antibiotics are effective against bacterial infections.",
+    "label": "SUPPORTS",
+    "domain": "pharmacology"
+  },
+  {
+    "id": "fever_052",
+    "claim": "The Wright brothers achieved powered flight in 1903.",
+    "label": "SUPPORTS",
+    "domain": "aviation_history"
+  },
+  {
+    "id": "fever_053",
+    "claim": "Cairo is the capital of Egypt.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_054",
+    "claim": "The chemical formula for table salt is NaCl.",
+    "label": "SUPPORTS",
+    "domain": "chemistry"
+  },
+  {
+    "id": "fever_055",
+    "claim": "The Roman Empire fell in the 5th century CE in the West.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_056",
+    "claim": "Humans only use 10 percent of their brains.",
+    "label": "REFUTES",
+    "domain": "neuroscience"
+  },
+  {
+    "id": "fever_057",
+    "claim": "The Pacific Ocean is the largest ocean basin.",
+    "label": "SUPPORTS",
+    "domain": "oceanography"
+  },
+  {
+    "id": "fever_058",
+    "claim": "The printing press was popularized by Gutenberg in the 15th century.",
+    "label": "SUPPORTS",
+    "domain": "history_tech"
+  },
+  {
+    "id": "fever_059",
+    "claim": "Penguins can fly long distances.",
+    "label": "REFUTES",
+    "domain": "ornithology"
+  },
+  {
+    "id": "fever_060",
+    "claim": "The human skeleton has 206 bones in adults.",
+    "label": "SUPPORTS",
+    "domain": "anatomy"
+  },
+  {
+    "id": "fever_061",
+    "claim": "The currency of Brazil is the peso.",
+    "label": "REFUTES",
+    "domain": "economics"
+  },
+  {
+    "id": "fever_062",
+    "claim": "Marie Curie won Nobel Prizes in Physics and Chemistry.",
+    "label": "SUPPORTS",
+    "domain": "physics_history"
+  },
+  {
+    "id": "fever_063",
+    "claim": "The Sahara is the largest hot desert in the world.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_064",
+    "claim": "Vaccines contain microchips for 5G tracking per CDC documents.",
+    "label": "REFUTES",
+    "domain": "immunology"
+  },
+  {
+    "id": "fever_065",
+    "claim": "The Taj Mahal is located in Agra, India.",
+    "label": "SUPPORTS",
+    "domain": "architecture"
+  },
+  {
+    "id": "fever_066",
+    "claim": "Sound travels faster than light in air.",
+    "label": "REFUTES",
+    "domain": "physics"
+  },
+  {
+    "id": "fever_067",
+    "claim": "The United Nations was founded in 1945.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_068",
+    "claim": "The Great Barrier Reef is a coral reef system off Australia.",
+    "label": "SUPPORTS",
+    "domain": "marine_biology"
+  },
+  {
+    "id": "fever_069",
+    "claim": "Eating carrots gives humans night vision superpowers.",
+    "label": "REFUTES",
+    "domain": "nutrition"
+  },
+  {
+    "id": "fever_070",
+    "claim": "The Mona Lisa is housed in the Louvre Museum.",
+    "label": "SUPPORTS",
+    "domain": "art_history"
+  },
+  {
+    "id": "fever_071",
+    "claim": "The Atlantic slave trade never existed according to shipping ledgers.",
+    "label": "REFUTES",
+    "domain": "history"
+  },
+  {
+    "id": "fever_072",
+    "claim": "DNA has a double-helix structure.",
+    "label": "SUPPORTS",
+    "domain": "molecular_biology"
+  },
+  {
+    "id": "fever_073",
+    "claim": "The first modern Olympic Games were held in Athens in 1896.",
+    "label": "SUPPORTS",
+    "domain": "sports_history"
+  },
+  {
+    "id": "fever_074",
+    "claim": "The Earth is 6000 years old according to radiometric dating.",
+    "label": "REFUTES",
+    "domain": "geology"
+  },
+  {
+    "id": "fever_075",
+    "claim": "The Internet was developed from ARPANET.",
+    "label": "SUPPORTS",
+    "domain": "computing_history"
+  },
+  {
+    "id": "fever_076",
+    "claim": "Cats are reptiles.",
+    "label": "REFUTES",
+    "domain": "zoology"
+  },
+  {
+    "id": "fever_077",
+    "claim": "The Renaissance began in Italy in the 14th century.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_078",
+    "claim": "The human liver can regenerate.",
+    "label": "SUPPORTS",
+    "domain": "hepatology"
+  },
+  {
+    "id": "fever_079",
+    "claim": "The Eiffel Tower was built for the 1889 World's Fair.",
+    "label": "SUPPORTS",
+    "domain": "architecture"
+  },
+  {
+    "id": "fever_080",
+    "claim": "The Moon landing footage was filmed in Area 51 in 1969.",
+    "label": "REFUTES",
+    "domain": "history_space"
+  },
+  {
+    "id": "fever_081",
+    "claim": "Oxygen makes up about 21 percent of Earth's atmosphere.",
+    "label": "SUPPORTS",
+    "domain": "atmospheric_science"
+  },
+  {
+    "id": "fever_082",
+    "claim": "The Colosseum is located in Rome.",
+    "label": "SUPPORTS",
+    "domain": "architecture"
+  },
+  {
+    "id": "fever_083",
+    "claim": "Sharks are mammals that nurse their young with milk.",
+    "label": "REFUTES",
+    "domain": "marine_biology"
+  },
+  {
+    "id": "fever_084",
+    "claim": "The Black Death was caused by Yersinia pestis.",
+    "label": "SUPPORTS",
+    "domain": "epidemiology_history"
+  },
+  {
+    "id": "fever_085",
+    "claim": "The capital of Australia is Sydney.",
+    "label": "REFUTES",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_086",
+    "claim": "Gravity on the Moon is about one-sixth of Earth's.",
+    "label": "SUPPORTS",
+    "domain": "physics"
+  },
+  {
+    "id": "fever_087",
+    "claim": "The Library of Alexandria never existed.",
+    "label": "REFUTES",
+    "domain": "history"
+  },
+  {
+    "id": "fever_088",
+    "claim": "Chocolate is made from cacao beans.",
+    "label": "SUPPORTS",
+    "domain": "food_science"
+  },
+  {
+    "id": "fever_089",
+    "claim": "The human eye can see infrared light unaided.",
+    "label": "REFUTES",
+    "domain": "optics"
+  },
+  {
+    "id": "fever_090",
+    "claim": "Nelson Mandela became President of South Africa in 1994.",
+    "label": "SUPPORTS",
+    "domain": "history"
+  },
+  {
+    "id": "fever_091",
+    "claim": "The Yangtze is the longest river in Asia.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_092",
+    "claim": "Birds evolved from theropod dinosaurs.",
+    "label": "SUPPORTS",
+    "domain": "paleontology"
+  },
+  {
+    "id": "fever_093",
+    "claim": "The Spanish flu pandemic occurred in 1918-1920.",
+    "label": "SUPPORTS",
+    "domain": "epidemiology"
+  },
+  {
+    "id": "fever_094",
+    "claim": "Copper is magnetic like iron at room temperature.",
+    "label": "REFUTES",
+    "domain": "physics"
+  },
+  {
+    "id": "fever_095",
+    "claim": "The Suez Canal connects the Mediterranean and Red Seas.",
+    "label": "SUPPORTS",
+    "domain": "geography"
+  },
+  {
+    "id": "fever_096",
+    "claim": "William Shakespeare never wrote any plays performed in London.",
+    "label": "REFUTES",
+    "domain": "literature"
+  },
+  {
+    "id": "fever_097",
+    "claim": "Honey never spoils due to low water activity.",
+    "label": "SUPPORTS",
+    "domain": "food_science"
+  },
+  {
+    "id": "fever_098",
+    "claim": "The human brain weighs about 10 kilograms on average.",
+    "label": "REFUTES",
+    "domain": "anatomy"
+  },
+  {
+    "id": "fever_099",
+    "claim": "The Trans-Siberian Railway spans Russia.",
+    "label": "SUPPORTS",
+    "domain": "transport_history"
+  },
+  {
+    "id": "fever_100",
+    "claim": "A secret city on Mars houses one million humans since 1975.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "space_conspiracy"
+  },
+  {
+    "id": "fever_101",
+    "claim": "An ancient lost continent under the Pacific was mapped in detail by 16th-century sailors.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "history_cartography"
   }
 ]

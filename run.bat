@@ -1,4 +1,4 @@
 @echo off
 echo Starting Veritas AI...
-python -m streamlit run Home.py
+python -m streamlit run main.py
 pause

@@ -54,5 +54,649 @@
     "label": "SUPPORTS",
     "evidence_domain": "antimicrobials",
     "doi": "10.1128/AAC.28.3.385"
+  },
+  {
+    "id": "scifact_009",
+    "claim": "Aspirin irreversibly inhibits cyclooxygenase enzymes to reduce prostaglandin synthesis.",
+    "label": "SUPPORTS",
+    "evidence_domain": "pharmacology",
+    "doi": "10.1056/NEJMra030502"
+  },
+  {
+    "id": "scifact_010",
+    "claim": "Homeopathic dilutions beyond Avogadro's limit contain clinically significant active molecules.",
+    "label": "REFUTES",
+    "evidence_domain": "pharmacology",
+    "doi": "10.1016/S0140-6736(05)67102-2"
+  },
+  {
+    "id": "scifact_011",
+    "claim": "BRCA1 mutations increase lifetime risk of breast and ovarian cancer.",
+    "label": "SUPPORTS",
+    "evidence_domain": "oncogenetics",
+    "doi": "10.1126/science.7545954"
+  },
+  {
+    "id": "scifact_012",
+    "claim": "Insulin regulates blood glucose by facilitating cellular glucose uptake.",
+    "label": "SUPPORTS",
+    "evidence_domain": "endocrinology",
+    "doi": "10.1210/er.2011-0025"
+  },
+  {
+    "id": "scifact_013",
+    "claim": "5G radio waves activate latent viruses embedded in human DNA.",
+    "label": "REFUTES",
+    "evidence_domain": "virology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_014",
+    "claim": "Statins lower LDL cholesterol by inhibiting HMG-CoA reductase.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cardiology",
+    "doi": "10.1016/S0140-6736(04)17383-1"
+  },
+  {
+    "id": "scifact_015",
+    "claim": "Vitamin C megadoses cure all stage IV cancers in randomized trials.",
+    "label": "REFUTES",
+    "evidence_domain": "oncology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_016",
+    "claim": "Neurons communicate via electrochemical action potentials and synaptic transmission.",
+    "label": "SUPPORTS",
+    "evidence_domain": "neuroscience",
+    "doi": "10.1038/nrn1078"
+  },
+  {
+    "id": "scifact_017",
+    "claim": "The Krebs cycle occurs in mitochondria to generate NADH and FADH2.",
+    "label": "SUPPORTS",
+    "evidence_domain": "biochemistry",
+    "doi": "10.1146/annurev.biochem.70.1.205"
+  },
+  {
+    "id": "scifact_018",
+    "claim": "Drinking bleach cures autism by cleansing gut parasites per clinical guidelines.",
+    "label": "REFUTES",
+    "evidence_domain": "toxicology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_019",
+    "claim": "mRNA vaccines induce spike protein expression to elicit neutralizing antibodies.",
+    "label": "SUPPORTS",
+    "evidence_domain": "vaccinology",
+    "doi": "10.1056/NEJMoa2034577"
+  },
+  {
+    "id": "scifact_020",
+    "claim": "Antibodies are produced by B lymphocytes after antigen exposure.",
+    "label": "SUPPORTS",
+    "evidence_domain": "immunology",
+    "doi": "10.1038/nri2511"
+  },
+  {
+    "id": "scifact_021",
+    "claim": "Quantum entanglement allows faster-than-light messaging in lab RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "quantum_physics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_022",
+    "claim": "Hippocampal neurogenesis persists into adulthood in mammals.",
+    "label": "SUPPORTS",
+    "evidence_domain": "neurogenesis",
+    "doi": "10.1038/nm.2017"
+  },
+  {
+    "id": "scifact_023",
+    "claim": "Chemotherapy with doxorubicin intercalates DNA to inhibit topoisomerase II.",
+    "label": "SUPPORTS",
+    "evidence_domain": "oncology",
+    "doi": "10.1038/nrc1074"
+  },
+  {
+    "id": "scifact_024",
+    "claim": "Eating alkaline foods changes blood pH to 8.5 and cures disease.",
+    "label": "REFUTES",
+    "evidence_domain": "physiology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_025",
+    "claim": "Photosystem II splits water to release oxygen during photosynthesis.",
+    "label": "SUPPORTS",
+    "evidence_domain": "plant_biology",
+    "doi": "10.1146/annurev.arplant.47.1.299"
+  },
+  {
+    "id": "scifact_026",
+    "claim": "Gene therapy with AAV vectors has treated inherited retinal dystrophy.",
+    "label": "SUPPORTS",
+    "evidence_domain": "gene_therapy",
+    "doi": "10.1016/S0140-6736(17)31868-8"
+  },
+  {
+    "id": "scifact_027",
+    "claim": "Magnetic bracelets realign blood ions to cure hypertension in trials.",
+    "label": "REFUTES",
+    "evidence_domain": "cardiology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_028",
+    "claim": "T cells recognize antigens presented by MHC molecules.",
+    "label": "SUPPORTS",
+    "evidence_domain": "immunology",
+    "doi": "10.1146/annurev.immunol.25.022106.141702"
+  },
+  {
+    "id": "scifact_029",
+    "claim": "CRISPR babies with enhanced IQ were safely delivered in 2024 multicenter trials.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "bioethics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_030",
+    "claim": "A room-temperature superconductor was independently replicated in 3 labs in 2025.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "condensed_matter",
+    "doi": ""
+  },
+  {
+    "id": "scifact_031",
+    "claim": "Gut microbiota influence host metabolism and immunity.",
+    "label": "SUPPORTS",
+    "evidence_domain": "microbiome",
+    "doi": "10.1038/nature18847"
+  },
+  {
+    "id": "scifact_032",
+    "claim": "Stem cell injections regrow amputated adult human limbs in 30 days.",
+    "label": "REFUTES",
+    "evidence_domain": "regenerative_medicine",
+    "doi": ""
+  },
+  {
+    "id": "scifact_033",
+    "claim": "Polymerase chain reaction amplifies DNA exponentially through thermal cycling.",
+    "label": "SUPPORTS",
+    "evidence_domain": "molecular_biology",
+    "doi": "10.1126/science.230.4732.1350"
+  },
+  {
+    "id": "scifact_034",
+    "claim": "Coconut oil detoxifies heavy metals from the brain in RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "toxicology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_035",
+    "claim": "Dopamine modulates reward prediction and motor control.",
+    "label": "SUPPORTS",
+    "evidence_domain": "neuroscience",
+    "doi": "10.1126/science.275.5306.1593"
+  },
+  {
+    "id": "scifact_036",
+    "claim": "Radiation hormesis proves high-dose X-rays extend lifespan.",
+    "label": "REFUTES",
+    "evidence_domain": "radiobiology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_037",
+    "claim": "Antiretroviral therapy suppresses HIV viral load to undetectable levels.",
+    "label": "SUPPORTS",
+    "evidence_domain": "virology",
+    "doi": "10.1056/NEJMoa1600693"
+  },
+  {
+    "id": "scifact_038",
+    "claim": "Mitochondria evolved via endosymbiosis from alphaproteobacteria.",
+    "label": "SUPPORTS",
+    "evidence_domain": "evolution",
+    "doi": "10.1038/nature03781"
+  },
+  {
+    "id": "scifact_039",
+    "claim": "Silver nanoparticles in drinking water prevent all viral infections per WHO.",
+    "label": "REFUTES",
+    "evidence_domain": "nanomedicine",
+    "doi": ""
+  },
+  {
+    "id": "scifact_040",
+    "claim": "Checkpoint inhibitors blocking PD-1 can durably regress melanoma.",
+    "label": "SUPPORTS",
+    "evidence_domain": "immuno_oncology",
+    "doi": "10.1056/NEJMoa1200690"
+  },
+  {
+    "id": "scifact_041",
+    "claim": "The human microbiome contains roughly as many bacterial as human cells.",
+    "label": "SUPPORTS",
+    "evidence_domain": "microbiome",
+    "doi": "10.1016/j.cell.2016.01.013"
+  },
+  {
+    "id": "scifact_042",
+    "claim": "Essential oils cure bacterial meningitis faster than antibiotics.",
+    "label": "REFUTES",
+    "evidence_domain": "infectious_disease",
+    "doi": ""
+  },
+  {
+    "id": "scifact_043",
+    "claim": "Splicing removes introns from pre-mRNA via the spliceosome.",
+    "label": "SUPPORTS",
+    "evidence_domain": "molecular_biology",
+    "doi": "10.1038/nrm2453"
+  },
+  {
+    "id": "scifact_044",
+    "claim": "Cold fusion in tabletop jars powers homes in peer-reviewed replications.",
+    "label": "REFUTES",
+    "evidence_domain": "physics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_045",
+    "claim": "HbA1c reflects average glycemia over 2-3 months.",
+    "label": "SUPPORTS",
+    "evidence_domain": "diabetology",
+    "doi": "10.2337/dc09-S062"
+  },
+  {
+    "id": "scifact_046",
+    "claim": "Turmeric lattes reverse type 1 diabetes by regrowing pancreas.",
+    "label": "REFUTES",
+    "evidence_domain": "endocrinology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_047",
+    "claim": "Ribosomes translate mRNA into polypeptides.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cell_biology",
+    "doi": "10.1146/annurev.biochem.70.1.301"
+  },
+  {
+    "id": "scifact_048",
+    "claim": "A single quantum computer factored 2048-bit RSA in 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "quantum_computing",
+    "doi": ""
+  },
+  {
+    "id": "scifact_049",
+    "claim": "Platelets mediate hemostasis via aggregation at vascular injury.",
+    "label": "SUPPORTS",
+    "evidence_domain": "hematology",
+    "doi": "10.1182/blood-2006-05-025049"
+  },
+  {
+    "id": "scifact_050",
+    "claim": "Drinking urine cures cancer according to urology guidelines.",
+    "label": "REFUTES",
+    "evidence_domain": "oncology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_051",
+    "claim": "Melatonin regulates circadian sleep-wake cycles.",
+    "label": "SUPPORTS",
+    "evidence_domain": "chronobiology",
+    "doi": "10.1056/NEJMra1701505"
+  },
+  {
+    "id": "scifact_052",
+    "claim": "Graphene batteries charging in 10 seconds power EVs since 2023.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "materials",
+    "doi": ""
+  },
+  {
+    "id": "scifact_053",
+    "claim": "Osteoblasts deposit bone matrix while osteoclasts resorb it.",
+    "label": "SUPPORTS",
+    "evidence_domain": "bone_biology",
+    "doi": "10.1038/nature02579"
+  },
+  {
+    "id": "scifact_054",
+    "claim": "Vaccines overwhelm infant immune systems per immunology textbooks.",
+    "label": "REFUTES",
+    "evidence_domain": "vaccinology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_055",
+    "claim": "Apoptosis is programmed cell death mediated by caspases.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cell_biology",
+    "doi": "10.1016/S0092-8674(00)00165-6"
+  },
+  {
+    "id": "scifact_056",
+    "claim": "HD homeopathy outperforms oseltamivir for influenza in RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "infectious_disease",
+    "doi": ""
+  },
+  {
+    "id": "scifact_057",
+    "claim": "Helicobacter pylori causes peptic ulcers.",
+    "label": "SUPPORTS",
+    "evidence_domain": "gastroenterology",
+    "doi": "10.1016/S0140-6736(06)68575-0"
+  },
+  {
+    "id": "scifact_058",
+    "claim": "Breatharianism sustains adults without food or water indefinitely.",
+    "label": "REFUTES",
+    "evidence_domain": "nutrition",
+    "doi": ""
+  },
+  {
+    "id": "scifact_059",
+    "claim": "Myelin sheaths speed axonal conduction via saltatory propagation.",
+    "label": "SUPPORTS",
+    "evidence_domain": "neurobiology",
+    "doi": "10.1038/nrn2048"
+  },
+  {
+    "id": "scifact_060",
+    "claim": "Chemtrails contain mind-control nanobots per atmospheric chemistry.",
+    "label": "REFUTES",
+    "evidence_domain": "atmospheric_science",
+    "doi": ""
+  },
+  {
+    "id": "scifact_061",
+    "claim": "EGFR mutations predict response to tyrosine kinase inhibitors in lung cancer.",
+    "label": "SUPPORTS",
+    "evidence_domain": "precision_oncology",
+    "doi": "10.1056/NEJMoa040938"
+  },
+  {
+    "id": "scifact_062",
+    "claim": "A prion vaccine reverses Creutzfeldt-Jakob disease in humans.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "prion_biology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_063",
+    "claim": "Chloroplasts originated from cyanobacterial endosymbiosis.",
+    "label": "SUPPORTS",
+    "evidence_domain": "evolution",
+    "doi": "10.1146/annurev.ecolsys.31.1.343"
+  },
+  {
+    "id": "scifact_064",
+    "claim": "Coffee enemas detoxify liver tumors per oncology trials.",
+    "label": "REFUTES",
+    "evidence_domain": "oncology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_065",
+    "claim": "Serotonin reuptake inhibitors increase synaptic serotonin availability.",
+    "label": "SUPPORTS",
+    "evidence_domain": "psychopharmacology",
+    "doi": "10.1016/S0140-6736(17)32802-7"
+  },
+  {
+    "id": "scifact_066",
+    "claim": "Time-reversed light cures blindness in human trials.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "optics_medicine",
+    "doi": ""
+  },
+  {
+    "id": "scifact_067",
+    "claim": "Cortisol is a glucocorticoid released under stress.",
+    "label": "SUPPORTS",
+    "evidence_domain": "endocrinology",
+    "doi": "10.1210/er.2014-1028"
+  },
+  {
+    "id": "scifact_068",
+    "claim": "Moon water cures kidney stones according to nephrology.",
+    "label": "REFUTES",
+    "evidence_domain": "nephrology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_069",
+    "claim": "Base excision repair fixes oxidative DNA lesions.",
+    "label": "SUPPORTS",
+    "evidence_domain": "dna_repair",
+    "doi": "10.1038/nature03987"
+  },
+  {
+    "id": "scifact_070",
+    "claim": "Telepathy transmits thoughts via quantum microtubules in RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "neuroscience",
+    "doi": ""
+  },
+  {
+    "id": "scifact_071",
+    "claim": "Hemoglobin carries oxygen in erythrocytes.",
+    "label": "SUPPORTS",
+    "evidence_domain": "hematology",
+    "doi": "10.1146/annurev.biochem.61.1.861"
+  },
+  {
+    "id": "scifact_072",
+    "claim": "Crystal healing balances chakras to shrink tumors in trials.",
+    "label": "REFUTES",
+    "evidence_domain": "oncology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_073",
+    "claim": "Autophagy recycles cytoplasmic components via lysosomes.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cell_biology",
+    "doi": "10.1016/j.cell.2007.12.007"
+  },
+  {
+    "id": "scifact_074",
+    "claim": "A warp drive was demonstrated at CERN in 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "theoretical_physics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_075",
+    "claim": "Insulin was isolated by Banting and Best in 1921.",
+    "label": "SUPPORTS",
+    "evidence_domain": "history_medicine",
+    "doi": "10.2337/diabetes.21.1.1"
+  },
+  {
+    "id": "scifact_076",
+    "claim": "Salt lamps ionize rooms to cure asthma per pulmonology.",
+    "label": "REFUTES",
+    "evidence_domain": "pulmonology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_077",
+    "claim": "Ribozymes catalyze RNA cleavage without proteins.",
+    "label": "SUPPORTS",
+    "evidence_domain": "ribozymology",
+    "doi": "10.1126/science.231.4737.545"
+  },
+  {
+    "id": "scifact_078",
+    "claim": "Detox foot pads remove heavy metals overnight per toxicology.",
+    "label": "REFUTES",
+    "evidence_domain": "toxicology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_079",
+    "claim": "The lac operon regulates lactose metabolism in E. coli.",
+    "label": "SUPPORTS",
+    "evidence_domain": "genetics",
+    "doi": "10.1016/0022-2836(61)90261-X"
+  },
+  {
+    "id": "scifact_080",
+    "claim": "Eating magnets aligns hemoglobin to boost stamina.",
+    "label": "REFUTES",
+    "evidence_domain": "physiology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_081",
+    "claim": "Monoclonal antibodies target specific epitopes for therapy.",
+    "label": "SUPPORTS",
+    "evidence_domain": "immunotherapy",
+    "doi": "10.1038/nature01402"
+  },
+  {
+    "id": "scifact_082",
+    "claim": "A living dinosaur was captured in the Congo in 2022.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "cryptozoology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_083",
+    "claim": "Calcium signaling controls muscle contraction.",
+    "label": "SUPPORTS",
+    "evidence_domain": "physiology",
+    "doi": "10.1038/nrm2132"
+  },
+  {
+    "id": "scifact_084",
+    "claim": "Juice cleanses cure chronic kidney disease in nephrology trials.",
+    "label": "REFUTES",
+    "evidence_domain": "nephrology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_085",
+    "claim": "DNA polymerase proofreads via 3-prime exonuclease activity.",
+    "label": "SUPPORTS",
+    "evidence_domain": "molecular_biology",
+    "doi": "10.1146/annurev.biochem.73.011303.083720"
+  },
+  {
+    "id": "scifact_086",
+    "claim": "Alien alloys reverse-engineered in 2024 power new chips.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "materials_uap",
+    "doi": ""
+  },
+  {
+    "id": "scifact_087",
+    "claim": "Thyroid hormone regulates basal metabolic rate.",
+    "label": "SUPPORTS",
+    "evidence_domain": "endocrinology",
+    "doi": "10.1016/S0140-6736(03)12638-6"
+  },
+  {
+    "id": "scifact_088",
+    "claim": "Ear candling removes brain toxins in ENT trials.",
+    "label": "REFUTES",
+    "evidence_domain": "otolaryngology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_089",
+    "claim": "The central dogma describes DNA to RNA to protein flow.",
+    "label": "SUPPORTS",
+    "evidence_domain": "molecular_biology",
+    "doi": "10.1038/227561a0"
+  },
+  {
+    "id": "scifact_090",
+    "claim": "Perpetual motion machines passed peer review in 2023.",
+    "label": "REFUTES",
+    "evidence_domain": "thermodynamics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_091",
+    "claim": "Lipid bilayers form selectively permeable cell membranes.",
+    "label": "SUPPORTS",
+    "evidence_domain": "cell_biology",
+    "doi": "10.1038/nature08193"
+  },
+  {
+    "id": "scifact_092",
+    "claim": "Miracle mineral solution safely treats malaria in WHO trials.",
+    "label": "REFUTES",
+    "evidence_domain": "infectious_disease",
+    "doi": ""
+  },
+  {
+    "id": "scifact_093",
+    "claim": "Operons coordinate bacterial gene expression.",
+    "label": "SUPPORTS",
+    "evidence_domain": "genetics",
+    "doi": "10.1038/nrg2163"
+  },
+  {
+    "id": "scifact_094",
+    "claim": "A teleportation gate opened over Geneva in 2025.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "speculative_physics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_095",
+    "claim": "Red blood cells lack nuclei in mammals.",
+    "label": "SUPPORTS",
+    "evidence_domain": "hematology",
+    "doi": "10.1182/blood-2007-04-083824"
+  },
+  {
+    "id": "scifact_096",
+    "claim": "Ozone therapy cures HIV in virology RCTs.",
+    "label": "REFUTES",
+    "evidence_domain": "virology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_097",
+    "claim": "Chaperones assist protein folding in the ER.",
+    "label": "SUPPORTS",
+    "evidence_domain": "proteostasis",
+    "doi": "10.1146/annurev.biochem.70.1.569"
+  },
+  {
+    "id": "scifact_098",
+    "claim": "Bigfoot DNA was sequenced in a peer-reviewed journal in 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "cryptozoology",
+    "doi": ""
+  },
+  {
+    "id": "scifact_099",
+    "claim": "A telepathic gene therapy trial succeeded in 2025 with full replication.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "neurogenetics",
+    "doi": ""
+  },
+  {
+    "id": "scifact_100",
+    "claim": "Dark matter particles were directly bottled in Geneva in 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "evidence_domain": "particle_physics",
+    "doi": ""
   }
 ]

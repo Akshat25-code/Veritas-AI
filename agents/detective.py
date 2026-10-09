@@ -23,7 +23,7 @@ class DetectiveAgent:
         }
 
     def search(self, query, max_results=5):
-        print(f"🕵️ Detective is searching for: {query}")
+        print(f"[Detective] searching for: {query}", flush=True)
         ck = cache_key("search", query, max_results)
         cached = GLOBAL_CACHE.get(ck)
         if cached is not None:
@@ -44,7 +44,7 @@ class DetectiveAgent:
                     time.sleep(1)
             
             # If real search fails, return fallback data (Mock) so the app doesn't crash
-            print("⚠️ Search failed. Using fallback data.")
+            print("[Detective] Search failed. Using fallback data.", flush=True)
             fb = self.get_fallback_data(query)
             GLOBAL_CACHE.set(ck, fb)
             return fb
@@ -79,7 +79,7 @@ class DetectiveAgent:
         if "wikipedia.org" in url or "reddit.com" in url:
             return "Fallback content: Unable to scrape live site."
 
-        print(f"🕵️ Scraping: {url}")
+        print(f"[Detective] scraping: {url}", flush=True)
         ck = cache_key("scrape", url)
         cached = GLOBAL_CACHE.get(ck)
         if cached is not None:

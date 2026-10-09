@@ -34,5 +34,569 @@
     "claim": "An undisclosed underground volcanic eruption under Lake Baikal will trigger the next ice age in 2031.",
     "label": "NOT_ENOUGH_INFO",
     "domain": "paleoclimatology"
+  },
+  {
+    "id": "climate_007",
+    "claim": "Deforestation in the Amazon reduces regional rainfall and biodiversity.",
+    "label": "SUPPORTS",
+    "domain": "ecology"
+  },
+  {
+    "id": "climate_008",
+    "claim": "Sea level rise since 1900 is driven mainly by thermal expansion and ice melt.",
+    "label": "SUPPORTS",
+    "domain": "oceanography"
+  },
+  {
+    "id": "climate_009",
+    "claim": "Renewable solar and wind capacity grew rapidly in the 2010s-2020s.",
+    "label": "SUPPORTS",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_010",
+    "claim": "The ozone hole over Antarctica was caused by CFCs.",
+    "label": "SUPPORTS",
+    "domain": "atmospheric_chemistry"
+  },
+  {
+    "id": "climate_011",
+    "claim": "2023 was among the warmest years in the instrumental record.",
+    "label": "SUPPORTS",
+    "domain": "climatology"
+  },
+  {
+    "id": "climate_012",
+    "claim": "Planting trees can sequester carbon but not instantly offset all fossil emissions.",
+    "label": "SUPPORTS",
+    "domain": "mitigation"
+  },
+  {
+    "id": "climate_013",
+    "claim": "Global warming stopped in 1998 and reversed since.",
+    "label": "REFUTES",
+    "domain": "climatology"
+  },
+  {
+    "id": "climate_014",
+    "claim": "Methane is a potent short-lived greenhouse gas from agriculture and fossil leaks.",
+    "label": "SUPPORTS",
+    "domain": "greenhouse_gases"
+  },
+  {
+    "id": "climate_015",
+    "claim": "Coral bleaching events intensified with marine heatwaves.",
+    "label": "SUPPORTS",
+    "domain": "marine_ecology"
+  },
+  {
+    "id": "climate_016",
+    "claim": "Electric vehicles produce zero lifecycle emissions including manufacturing.",
+    "label": "REFUTES",
+    "domain": "lifecycle_analysis"
+  },
+  {
+    "id": "climate_017",
+    "claim": "Permafrost thaw releases stored carbon and methane.",
+    "label": "SUPPORTS",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_018",
+    "claim": "Hurricane frequency globally doubled every single year since 2000.",
+    "label": "REFUTES",
+    "domain": "attribution"
+  },
+  {
+    "id": "climate_019",
+    "claim": "The Paris Agreement aims to limit warming well below 2C.",
+    "label": "SUPPORTS",
+    "domain": "policy"
+  },
+  {
+    "id": "climate_020",
+    "claim": "Cloud seeding ended all droughts in East Africa in 2022.",
+    "label": "REFUTES",
+    "domain": "geoengineering"
+  },
+  {
+    "id": "climate_021",
+    "claim": "Ocean acidification follows increased CO2 uptake by seawater.",
+    "label": "SUPPORTS",
+    "domain": "ocean_chemistry"
+  },
+  {
+    "id": "climate_022",
+    "claim": "Antarctic ice sheet gained 5000 gigatons every year since 2015.",
+    "label": "REFUTES",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_023",
+    "claim": "Urban heat islands make cities warmer than rural surroundings.",
+    "label": "SUPPORTS",
+    "domain": "urban_climate"
+  },
+  {
+    "id": "climate_024",
+    "claim": "Chemtrails control hurricanes per NOAA advisories.",
+    "label": "REFUTES",
+    "domain": "conspiracy"
+  },
+  {
+    "id": "climate_025",
+    "claim": "Glacier retreat is observed on most continents.",
+    "label": "SUPPORTS",
+    "domain": "glaciology"
+  },
+  {
+    "id": "climate_026",
+    "claim": "A single volcanic winter will cancel all warming by 2030.",
+    "label": "REFUTES",
+    "domain": "volcanology"
+  },
+  {
+    "id": "climate_027",
+    "claim": "Energy efficiency reduces demand growth.",
+    "label": "SUPPORTS",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_028",
+    "claim": "The Great Barrier Reef fully recovered permanently in 2021.",
+    "label": "REFUTES",
+    "domain": "marine_ecology"
+  },
+  {
+    "id": "climate_029",
+    "claim": "Wildfire season lengthened in western North America.",
+    "label": "SUPPORTS",
+    "domain": "fire_ecology"
+  },
+  {
+    "id": "climate_030",
+    "claim": "HAARP controls earthquakes and climate per geophysics.",
+    "label": "REFUTES",
+    "domain": "conspiracy"
+  },
+  {
+    "id": "climate_031",
+    "claim": "Groundwater depletion affects sea level and agriculture.",
+    "label": "SUPPORTS",
+    "domain": "hydrology"
+  },
+  {
+    "id": "climate_032",
+    "claim": "The Gulf Stream stopped completely in 2020.",
+    "label": "REFUTES",
+    "domain": "oceanography"
+  },
+  {
+    "id": "climate_033",
+    "claim": "Mangroves protect coasts and store blue carbon.",
+    "label": "SUPPORTS",
+    "domain": "coastal_ecology"
+  },
+  {
+    "id": "climate_034",
+    "claim": "Solar panels cause global cooling by blocking sunlight globally.",
+    "label": "REFUTES",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_035",
+    "claim": "Drought severity increased in the Mediterranean.",
+    "label": "SUPPORTS",
+    "domain": "hydrology"
+  },
+  {
+    "id": "climate_036",
+    "claim": "The Moon's phases drive multidecadal warming trends.",
+    "label": "REFUTES",
+    "domain": "climatology"
+  },
+  {
+    "id": "climate_037",
+    "claim": "Wetlands are major natural methane sources.",
+    "label": "SUPPORTS",
+    "domain": "biogeochemistry"
+  },
+  {
+    "id": "climate_038",
+    "claim": "All deserts are expanding at 10 km per year.",
+    "label": "REFUTES",
+    "domain": "desertification"
+  },
+  {
+    "id": "climate_039",
+    "claim": "Heatwaves increase mortality risk for elderly.",
+    "label": "SUPPORTS",
+    "domain": "health"
+  },
+  {
+    "id": "climate_040",
+    "claim": "A hidden ocean under the Sahara will refill all aquifers by 2027.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "hydrogeology"
+  },
+  {
+    "id": "climate_041",
+    "claim": "Peatlands store disproportionate soil carbon.",
+    "label": "SUPPORTS",
+    "domain": "carbon_cycle"
+  },
+  {
+    "id": "climate_042",
+    "claim": "Climate models have zero skill per IPCC.",
+    "label": "REFUTES",
+    "domain": "modeling"
+  },
+  {
+    "id": "climate_043",
+    "claim": "Shifting monsoons affect South Asian agriculture.",
+    "label": "SUPPORTS",
+    "domain": "monsoon"
+  },
+  {
+    "id": "climate_044",
+    "claim": "Underground lizard people control weather satellites.",
+    "label": "REFUTES",
+    "domain": "conspiracy"
+  },
+  {
+    "id": "climate_045",
+    "claim": "Sea ice loss amplifies Arctic warming via albedo feedback.",
+    "label": "SUPPORTS",
+    "domain": "feedback"
+  },
+  {
+    "id": "climate_046",
+    "claim": "The Sahara was green 6000 years ago due to orbital forcing.",
+    "label": "SUPPORTS",
+    "domain": "paleoclimate"
+  },
+  {
+    "id": "climate_047",
+    "claim": "Wind turbines cause global wind depletion and still air.",
+    "label": "REFUTES",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_048",
+    "claim": "Ocean heat content rose to record levels in the 2020s.",
+    "label": "SUPPORTS",
+    "domain": "oceanography"
+  },
+  {
+    "id": "climate_049",
+    "claim": "A 2026 comet will reverse all greenhouse warming.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "astronomy_climate"
+  },
+  {
+    "id": "climate_050",
+    "claim": "Boreal forests are shifting northward.",
+    "label": "SUPPORTS",
+    "domain": "ecology"
+  },
+  {
+    "id": "climate_051",
+    "claim": "Recycling alone offsets all national emissions.",
+    "label": "REFUTES",
+    "domain": "mitigation"
+  },
+  {
+    "id": "climate_052",
+    "claim": "Atmospheric rivers drive West Coast extremes.",
+    "label": "SUPPORTS",
+    "domain": "hydrometeorology"
+  },
+  {
+    "id": "climate_053",
+    "claim": "The Little Ice Age was a global deep freeze to -50C.",
+    "label": "REFUTES",
+    "domain": "paleoclimate"
+  },
+  {
+    "id": "climate_054",
+    "claim": "Soil carbon sequestration can be enhanced by cover crops.",
+    "label": "SUPPORTS",
+    "domain": "agriculture"
+  },
+  {
+    "id": "climate_055",
+    "claim": "A secret glacier in Antarctica grows 100 m daily since 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_056",
+    "claim": "Tropical cyclones intensify faster over warmer oceans.",
+    "label": "SUPPORTS",
+    "domain": "cyclones"
+  },
+  {
+    "id": "climate_057",
+    "claim": "Desalination solves all water scarcity with zero energy.",
+    "label": "REFUTES",
+    "domain": "water"
+  },
+  {
+    "id": "climate_058",
+    "claim": "Phenology shifts show earlier springs.",
+    "label": "SUPPORTS",
+    "domain": "phenology"
+  },
+  {
+    "id": "climate_059",
+    "claim": "The thermohaline circulation has no role in climate.",
+    "label": "REFUTES",
+    "domain": "oceanography"
+  },
+  {
+    "id": "climate_060",
+    "claim": "Blue carbon ecosystems include mangroves and seagrasses.",
+    "label": "SUPPORTS",
+    "domain": "coastal_ecology"
+  },
+  {
+    "id": "climate_061",
+    "claim": "A new island nation will emerge in the Pacific in 2028 with UN seat.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "geopolitics_climate"
+  },
+  {
+    "id": "climate_062",
+    "claim": "Aerosols have a net cooling effect masking some warming.",
+    "label": "SUPPORTS",
+    "domain": "aerosols"
+  },
+  {
+    "id": "climate_063",
+    "claim": "All glaciers will vanish by next Tuesday.",
+    "label": "REFUTES",
+    "domain": "glaciology"
+  },
+  {
+    "id": "climate_064",
+    "claim": "Crop yields are sensitive to heat stress at flowering.",
+    "label": "SUPPORTS",
+    "domain": "agriculture"
+  },
+  {
+    "id": "climate_065",
+    "claim": "Weather and climate are the same thing.",
+    "label": "REFUTES",
+    "domain": "terminology"
+  },
+  {
+    "id": "climate_066",
+    "claim": "Hydrogen can decarbonize hard-to-electrify sectors.",
+    "label": "SUPPORTS",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_067",
+    "claim": "A mirror array in orbit already cools Earth by 2C.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "geoengineering"
+  },
+  {
+    "id": "climate_068",
+    "claim": "Ecosystem range shifts are documented uphill and poleward.",
+    "label": "SUPPORTS",
+    "domain": "ecology"
+  },
+  {
+    "id": "climate_069",
+    "claim": "Nuclear power emits CO2 like coal per lifecycle.",
+    "label": "REFUTES",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_070",
+    "claim": "Flood risk rises with heavier precipitation events.",
+    "label": "SUPPORTS",
+    "domain": "hydrology"
+  },
+  {
+    "id": "climate_071",
+    "claim": "The Younger Dryas was caused by aliens.",
+    "label": "REFUTES",
+    "domain": "paleoclimate"
+  },
+  {
+    "id": "climate_072",
+    "claim": "Carbon capture can supplement deep emissions cuts.",
+    "label": "SUPPORTS",
+    "domain": "mitigation"
+  },
+  {
+    "id": "climate_073",
+    "claim": "A lost weather satellite found in 2025 rewrites all records.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "history_climate"
+  },
+  {
+    "id": "climate_074",
+    "claim": "Permafrost covers about 15 percent of Northern Hemisphere land.",
+    "label": "SUPPORTS",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_075",
+    "claim": "Lightning powers all city grids in Venezuela.",
+    "label": "REFUTES",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_076",
+    "claim": "Kelps forests shelter marine biodiversity.",
+    "label": "SUPPORTS",
+    "domain": "marine_ecology"
+  },
+  {
+    "id": "climate_077",
+    "claim": "The Sun will explode next year ending climate debate.",
+    "label": "REFUTES",
+    "domain": "astrophysics"
+  },
+  {
+    "id": "climate_078",
+    "claim": "Short-lived climate pollutants include methane and black carbon.",
+    "label": "SUPPORTS",
+    "domain": "pollutants"
+  },
+  {
+    "id": "climate_079",
+    "claim": "A time machine retrieved 2100 climate data in 2025.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "speculative"
+  },
+  {
+    "id": "climate_080",
+    "claim": "Coral reefs support high marine biodiversity.",
+    "label": "SUPPORTS",
+    "domain": "marine_ecology"
+  },
+  {
+    "id": "climate_081",
+    "claim": "Sea walls alone stop all sea level harm forever.",
+    "label": "REFUTES",
+    "domain": "adaptation"
+  },
+  {
+    "id": "climate_082",
+    "claim": "Dust fertilizes oceans with iron.",
+    "label": "SUPPORTS",
+    "domain": "biogeochemistry"
+  },
+  {
+    "id": "climate_083",
+    "claim": "The Medieval Warm Period was warmer globally than today.",
+    "label": "REFUTES",
+    "domain": "paleoclimate"
+  },
+  {
+    "id": "climate_084",
+    "claim": "Public transit cuts per-capita transport emissions.",
+    "label": "SUPPORTS",
+    "domain": "transport"
+  },
+  {
+    "id": "climate_085",
+    "claim": "Ayet, a new greenhouse gas 1000x CO2, was found in 2026 caves.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "atmospheric_chemistry"
+  },
+  {
+    "id": "climate_086",
+    "claim": "Ice cores trap ancient air for CO2 reconstruction.",
+    "label": "SUPPORTS",
+    "domain": "paleoclimate"
+  },
+  {
+    "id": "climate_087",
+    "claim": "Tornadoes are prevented by wind farms entirely.",
+    "label": "REFUTES",
+    "domain": "severe_weather"
+  },
+  {
+    "id": "climate_088",
+    "claim": "Heat pumps are efficient for building heating.",
+    "label": "SUPPORTS",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_089",
+    "claim": "The Bermuda Triangle swallows climate buoys by design.",
+    "label": "REFUTES",
+    "domain": "conspiracy"
+  },
+  {
+    "id": "climate_090",
+    "claim": "Deoxygenation expands ocean dead zones.",
+    "label": "SUPPORTS",
+    "domain": "oceanography"
+  },
+  {
+    "id": "climate_091",
+    "claim": "Atlantis sea level records from 9000 BCE were recovered intact.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "myth_climate"
+  },
+  {
+    "id": "climate_092",
+    "claim": "Afforestation in arid zones needs water tradeoffs.",
+    "label": "SUPPORTS",
+    "domain": "land_use"
+  },
+  {
+    "id": "climate_093",
+    "claim": "Glaciers grow when it snows once.",
+    "label": "REFUTES",
+    "domain": "glaciology"
+  },
+  {
+    "id": "climate_094",
+    "claim": "Climate literacy improves adaptation decisions.",
+    "label": "SUPPORTS",
+    "domain": "education"
+  },
+  {
+    "id": "climate_095",
+    "claim": "A giant air purifier in Tibet fixed global CO2 in 2024.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "geoengineering"
+  },
+  {
+    "id": "climate_096",
+    "claim": "Tidal energy can power all coastal megacities alone with no storage.",
+    "label": "REFUTES",
+    "domain": "energy"
+  },
+  {
+    "id": "climate_097",
+    "claim": "A 2025 iceberg the size of Texas melted overnight without trace.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "cryosphere"
+  },
+  {
+    "id": "climate_098",
+    "claim": "Regenerative grazing alone reverses all warming by 2030.",
+    "label": "REFUTES",
+    "domain": "agriculture"
+  },
+  {
+    "id": "climate_099",
+    "claim": "A Pacific garbage island became a UN member in 2026.",
+    "label": "NOT_ENOUGH_INFO",
+    "domain": "geopolitics"
+  },
+  {
+    "id": "climate_100",
+    "claim": "Lightning farms power Tokyo fully since 2024.",
+    "label": "REFUTES",
+    "domain": "energy"
   }
 ]

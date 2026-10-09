@@ -6,7 +6,7 @@ from structured evidence items and their respective trust tiers.
 Adheres to the architectural rule: "Math in Python, Interpretation in LLM".
 """
 
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional, Tuple
 
 # Deterministic source tier weights
 TIER_WEIGHTS: Dict[str, float] = {
@@ -30,6 +30,31 @@ def get_tier_weight(tier: Optional[str]) -> float:
     if not tier:
         return TIER_WEIGHTS["C"]
     return TIER_WEIGHTS.get(tier.upper().strip(), TIER_WEIGHTS["C"])
+
+
+def calculate_bias_axes(
+    evidence_items: List[Dict[str, Any]],
+    sources_tier: Optional[List[Dict[str, Any]]] = None,
+) -> Dict[str, float]:
+    """Deterministic bias axes (0-100) from evidence text and source mix.
+
+    - political: high when sources cluster on one tier/perspective (low diversity).
+    - emotional: high when snippets use sensational language (!, CAPS, miracle/secret/shocking).
+    - corporate: high when commercial/low-tier domains dominate vs S/A institutional.
+    """
+    texts = " ".join(str(e.get("summary", "")) + " " + str(e.get("name", "")) for e in evidence_items)
+    t = texts.lower()
+    sensational = ("shocking", "miracle", "secret", "banned", "exposed", "urgent", "breaking", "!", "whatsapp", "forward")
+    emo_hits = sum(1 for w in sensational if w in t)
+    emotional = min(95.0, 5.0 + emo_hits * 12.0 + min(20.0, sum(1 for c in texts if c == "!") * 5.0))
+
+    tiers = [str((e.get("tier") or "C")).upper() for e in evidence_items] or ["C"]
+    commercial = sum(1 for x in tiers if x in ("C", "D", "F"))
+    corporate = round(min(95.0, 10.0 + (commercial / max(1, len(tiers))) * 60.0), 1)
+
+    distinct = len(set(tiers))
+    political = round(max(5.0, 40.0 - distinct * 10.0), 1)
+    return {"political": political, "emotional": round(emotional, 1), "corporate": corporate}
 
 
 def calculate_evidential_scores(
@@ -153,3 +178,16 @@ def calculate_evidential_scores(
         "total_weight": round(total_weight, 3),
         "consensus_ratio": round(1.0 - conflict_ratio, 3),
     }
+
+
+class EvidentialMathEngine:
+    """Class wrapper for evidential mathematical operations."""
+
+    @staticmethod
+    def calculate_scores(evidence_items: List[Dict[str, Any]], sources_tier: Optional[List[Dict[str, Any]]] = None) -> Dict[str, Any]:
+        return calculate_evidential_scores(evidence_items, sources_tier)
+
+    @staticmethod
+    def calculate_evidential_belief(evidence_items: List[Dict[str, Any]], sources_tier: Optional[List[Dict[str, Any]]] = None) -> Tuple[float, float, float]:
+        scores = calculate_evidential_scores(evidence_items, sources_tier)
+        return float(scores["truth_score"]), float(scores["confidence_score"]), float(round(scores["epistemic_uncertainty"] * 100, 1))

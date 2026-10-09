@@ -3,7 +3,9 @@
     "evaluation_date": "2026-09-20",
     "framework": "Veritas 2.0 Multi-Agent Truth Engine",
     "datasets": ["FEVER", "SciFact", "Climate-FEVER"],
-    "total_benchmark_claims": 300
+    "total_benchmark_claims": 301,
+    "provenance": "Historical API-key run (Gemini 1.5 Pro). For live measured numbers on current code, run evaluation/runner.py::run_ablation_study (offline fallback when no key).",
+    "dataset_files": ["datasets/fever_sample.json (101)", "datasets/scifact_sample.json (100)", "datasets/climate_fever_sample.json (100)"]
   },
   "comparative_ablation_results": [
     {

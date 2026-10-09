@@ -5,15 +5,16 @@ The entry point for the application, featuring a minimalist "Modern SaaS" design
 ![Home Page](home_page.png)
 
 ## 2. Veritas App Interface
-The main investigation console.
-![App Interface](app_interface.png)
-> **Note**: This interface features the "System Status" indicators, the Chat Console, and the Sidebar for API configuration.
+The main investigation console (Streamlit `main.py`: Chat / Serious Council / Library).
+![App Thumbnail](veritas_thumbnail.png)
+> **Note**: Sidebar holds BYOK vault, profile, mode switcher, and live metrics (investigations, cache hit ratio).
 
-## 3. Verdict & Visualization
-The final output showing the Truth Score and Bias Radar.
-*(Add `verdict_view.png` here)*
-> **Note**: The Truth Score uses a gauge chart, and the Bias Radar uses a spider chart to visualize political and emotional bias.
+## 3. Verdict & Visualization — TODO capture
+Capture from live run (`python -m streamlit run main.py` → Serious Mode):
+1. Truth gauge (`render_circular_truth_gauge`) + 5-agent consensus matrix.
+2. Truth Radar (`plot_bias_radar`) + deliberation theater.
+Save as `docs/verdict_view.png` and replace this placeholder text with `![Verdict](verdict_view.png)`.
 
-## 4. PDF Report
-Example of the downloadable PDF report.
-*(Add `report_sample.png` here)*
+## 4. PDF Report — TODO capture
+Run Serious Mode → Download PDF Dossier → screenshot first page.
+Save as `docs/report_sample.png` and embed as `![Report](report_sample.png)`.

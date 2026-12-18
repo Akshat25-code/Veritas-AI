@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+### Added
+- Evaluation-dimension test suite (`tests/test_evaluation_dimensions.py`) covering factual accuracy, uncertainty handling, and explanation quality.
+- GitHub Actions CI (`.github/workflows/ci.yml`) runs the evaluation benchmarks and test suite on every push and pull request.
+- GitHub issue templates and pull request template under `.github/`.
+- README FAQ on fast chat vs. 5-agent council, supported languages, and `truth_score` / `uncertainty_flag`.
+- README badges for CI, license, and version.
+
 ## [v3.0.1] - 2026-10-09
 ### Fixed
 - Entrypoints: `run.bat`, README, and checklist now use `main.py` (removed stale `Home.py` references).

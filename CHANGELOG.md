@@ -1,14 +1,16 @@
 # Changelog
 
-## [Unreleased]
+## [3.0.1] - 2026-12-20
+*(Consolidates v3.0.1 base commit `5d90668` on 2026-10-09, CI/eval hardening commit `49e0df0` on 2026-12-18, and final release hardening on 2026-12-20.)*
+
 ### Added
-- Evaluation-dimension test suite (`tests/test_evaluation_dimensions.py`) covering factual accuracy, uncertainty handling, and explanation quality.
+- `AGENTS.md` repository guide for AI coding agents (architecture, commands, invariants, known gotchas, CI rules).
+- Evaluation-dimension test suite (`tests/test_evaluation_dimensions.py`, 15 tests) covering factual accuracy, uncertainty handling, and explanation quality (bringing total suite to 106 tests).
 - GitHub Actions CI (`.github/workflows/ci.yml`) runs the evaluation benchmarks and test suite on every push and pull request.
 - GitHub issue templates and pull request template under `.github/`.
 - README FAQ on fast chat vs. 5-agent council, supported languages, and `truth_score` / `uncertainty_flag`.
-- README badges for CI, license, and version.
+- README shields.io badge row for CI (`branch=master`), latest Release, License, Stars, Forks, Benchmarks, Evals, Python, and Tests.
 
-## [v3.0.1] - 2026-10-09
 ### Fixed
 - Entrypoints: `run.bat`, README, and checklist now use `main.py` (removed stale `Home.py` references).
 - Dockerfile serves both FastAPI `:8000` and Streamlit `:8501`.

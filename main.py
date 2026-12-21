@@ -1,5 +1,5 @@
 """
-Veritas v3.0 — Universal Multi-Agent Epistemic Truth Engine.
+Tattvya AI v3.0 — Universal Multi-Agent Epistemic Truth Engine.
 Implements:
 - Mode 1: Conversational Fact-Checking Chatbot (3 Fast Micro-Agents + Mandatory Source Grounding)
 - Mode 2: Serious Deep-Dive Mode (Universal 5-Agent Council + Bayesian Consensus Dossier)
@@ -14,7 +14,7 @@ import os
 import hashlib
 from typing import Dict, Any, List, Optional
 
-# Core Veritas Modules
+# Core Tattvya AI Modules
 from utils.styles import ThemeManager
 from utils.visuals import Visualizer
 from utils.llm_gateway import (
@@ -24,7 +24,7 @@ from utils.llm_gateway import (
     ALLOWED_FRONTIER_MODELS,
     DEFAULT_MODELS
 )
-from utils.baas_client import VeritasBaaSClient, UserProfile
+from utils.baas_client import TattvyaBaaSClient, UserProfile
 from agents.mode1_fast_chat import Mode1FastChatOrchestrator
 from agents.council_5agents import Mode2SeriousCouncilOrchestrator
 from utils.exporter import ReportGenerator
@@ -47,7 +47,7 @@ def _stable_key(text: str) -> str:
 
 # 1. Page Configuration
 st.set_page_config(
-    page_title="Veritas | Universal Epistemic Engine",
+    page_title="Tattvya AI | Universal Epistemic Engine",
     page_icon="⚖️",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -63,7 +63,7 @@ if "chat_messages" not in st.session_state:
         {
             "role": "assistant",
             "content": (
-                "Namaste & Welcome to **Veritas 3.0**. I am your epistemic research companion.\n\n"
+                "Namaste & Welcome to **Tattvya AI 3.0**. I am your epistemic research companion.\n\n"
                 "You can ask me to verify **any claim**—whether it is a sacred shloka from the "
                 "*Bhagavad Gita* or *Vedas*, a breaking political speech, regional news, or a medical breakthrough. "
                 "Every factual statement I provide will include **grounded primary citations**."
@@ -79,7 +79,7 @@ if "serious_dossier" not in st.session_state:
     st.session_state.serious_dossier = None
 
 # Initialize BaaS Client
-baas = VeritasBaaSClient()
+baas = TattvyaBaaSClient()
 if "user_profile" not in st.session_state:
     st.session_state.user_profile = baas.create_guest_session()
 
@@ -88,7 +88,7 @@ st.markdown(ThemeManager.get_theme_css(st.session_state.theme_mode), unsafe_allo
 
 # 3. Sidebar: BYOK Key Vault, Profile & Navigation
 with st.sidebar:
-    st.markdown("### ⚖️ VERITAS PRO")
+    st.markdown("### ⚖️ TATTVYA AI PRO")
     st.caption("Universal Multi-Agent Epistemic Engine")
 
     # User Profile Pill
@@ -240,7 +240,7 @@ _mode_meta = {
     "serious": ("🔬 Mode 2 · Serious 5-Agent Council", "Deep dossier · Bayesian truth score 0–100"),
     "library": ("📚 Dossier Library", "Private cloud archive · search + share"),
 }
-_hero_title, _hero_sub = _mode_meta.get(st.session_state.app_mode, ("⚖️ Veritas", "Epistemic Truth Engine"))
+_hero_title, _hero_sub = _mode_meta.get(st.session_state.app_mode, ("⚖️ Tattvya AI", "Epistemic Truth Engine"))
 st.markdown(
     f"""
     <div class="veritas-hero">
@@ -279,7 +279,7 @@ st.markdown(
     f'<div class="mode-active-note">Active: <b>{_hero_title}</b> · {_hero_sub}</div>',
     unsafe_allow_html=True,
 )
-with st.expander("👋 New here? How Veritas works (30s tour)", expanded=False):
+with st.expander("👋 New here? How Tattvya AI works (30s tour)", expanded=False):
     st.write(
         "1) **Chat** any claim → get grounded answer with source pills. "
         "2) Click a source → inspect verse/paper in the drawer. "
@@ -326,7 +326,7 @@ if st.session_state.app_mode == "chat":
             else:
                 st.markdown(
                     f"""<div style="background:var(--bg-surface); border-left:3px solid var(--accent-truth); border-top:1px solid var(--border-subtle); border-right:1px solid var(--border-subtle); border-bottom:1px solid var(--border-subtle); border-radius:10px; padding:16px 20px; margin-bottom:14px;">
-                    <div style="font-size:12px; font-weight:700; color:var(--accent-truth); margin-bottom:6px;">⚖️ VERITAS ASSISTANT (GROUNDED)</div>
+                    <div style="font-size:12px; font-weight:700; color:var(--accent-truth); margin-bottom:6px;">⚖️ TATTVYA AI ASSISTANT (GROUNDED)</div>
                     {msg["content"]}
                     </div>""",
                     unsafe_allow_html=True
@@ -569,7 +569,7 @@ elif st.session_state.app_mode == "serious":
                 sources=dossier.get("primary_sources", [])
             )
             with open(pdf_path, "rb") as f:
-                st.download_button("📥 Download PDF Dossier", data=f.read(), file_name="veritas_dossier.pdf", use_container_width=True)
+                st.download_button("📥 Download PDF Dossier", data=f.read(), file_name="tattvya_ai_dossier.pdf", use_container_width=True)
 
         with act_col2:
             dos_id = dossier.get("dossier_id", "demo")
@@ -636,7 +636,7 @@ elif st.session_state.app_mode == "library":
 st.markdown(
     """
     <div class="veritas-footer">
-      <span>⚖️ Veritas v3.0.1 · Deterministic fallback works offline · BYOK keys never leave your browser</span>
+      <span>⚖️ Tattvya AI v3.0.1 · Deterministic fallback works offline · BYOK keys never leave your browser</span>
       <span><a href="https://github.com/Akshat25-code/Veritas-AI" target="_blank" rel="noopener">GitHub</a> · <a href="http://localhost:8000/docs" target="_blank" rel="noopener">API docs</a> · WCAG-aware contrast · Reduced-motion respected</span>
     </div>
     """,

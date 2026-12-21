@@ -1,4 +1,4 @@
-# ⚖️ Veritas: The AI Truth Engine · v3.0.1
+# ⚖️ Tattvya AI: The Evidence Ledger · v4.0.0
 
 > **"Trust, but verify."** — A multi-agent epistemic truth engine that grounds every claim in primary sources, scores it with Bayesian math, and shows its work.
 
@@ -12,14 +12,14 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](requirements.txt)
 [![Tests](https://img.shields.io/badge/tests-106-brightgreen)](tests)
 
-![Veritas home UI](docs/home_page.png)
+![Tattvya AI home UI](docs/home_page.png)
 
 **Reliability by design:** every stage has timeout + deterministic fallback — verdicts generate even with **no API key** (offline canonical registries + tier-weighted scoring).
 
 ---
 ## 📑 Table of Contents
 
-- [Why Veritas](#-why-veritas)
+- [Why Tattvya AI](#-why-tattvya-ai)
 - [Two modes](#-two-modes)
 - [Features](#-features)
 - [Architecture](#-architecture)
@@ -39,9 +39,9 @@
 - [Citation & license](#-citation--license)
 
 ---
-## 🧠 Why Veritas
+## 🧠 Why Tattvya AI
 
-Single-LLM fact-checks hallucinate citations and hide uncertainty. Veritas splits the job:
+Single-LLM fact-checks hallucinate citations and hide uncertainty. Tattvya AI splits the job:
 
 | Agent | Role |
 |---|---|
@@ -146,8 +146,8 @@ uvicorn api.service:app --host 0.0.0.0 --port 8000
 
 **Option C — Both via Docker:**
 ```powershell
-docker build -t veritas:latest .
-docker run -p 8000:8000 -p 8501:8501 veritas:latest
+docker build -t tattvya-ai:latest .
+docker run -p 8000:8000 -p 8501:8501 tattvya-ai:latest
 ```
 
 Or double-click `run.bat` (runs `streamlit run main.py`).
@@ -201,7 +201,7 @@ Current: **5/5 smoke queries pass offline** (fallback stance cues + known-fact m
 ---
 ## 📦 Deployment
 
-- **Cloud Run (API):** `./deploy_cloud_run.ps1 -ProjectId YOUR_GCP_PROJECT -ServiceName veritas-api -Region us-central1` (set `GEMINI_API_KEY` env).
+- **Cloud Run (API):** `./deploy_cloud_run.ps1 -ProjectId YOUR_GCP_PROJECT -ServiceName tattvya-ai-api -Region us-central1` (set `GEMINI_API_KEY` env).
 - **Firebase BaaS:** create project → enable Google Auth + Firestore → `firebase deploy --only firestore:rules` (`firestore.rules`) → set `FIREBASE_PROJECT_ID` + `FIREBASE_CREDENTIALS_JSON` → sidebar *Production Firebase sign-in* with ID token. Unset = local SQLite fallback (`data/baas_local.db`).
 - **Frontend:** `firebase.json` hosting stub + Cloudflare Pages (300+ edge cities); point `/share/*` to public dossiers. Details: `docs/DEPLOYMENT.md`.
 
@@ -246,7 +246,7 @@ Dockerfile / firebase.json / firestore.rules / deploy_cloud_run.ps1
 ## 📸 Screenshots
 
 - `docs/home_page.png` — landing/chat (present)
-- `docs/veritas_thumbnail.png` — console (present)
+- `docs/images/ui-chat.png` — chat console (present)
 - `docs/verdict_view.png`, `docs/report_sample.png` — capture from Serious Mode (see `docs/SCREENSHOTS.md`)
 
 ---

@@ -1,5 +1,5 @@
 """
-Atomic Proposition Deconstructor for Veritas 2.0.
+Atomic Proposition Deconstructor for Tattvya AI 4.0.
 
 Decomposes complex multi-faceted claims into independent, atomic propositions
 so that partial truths and mixed claims can be evaluated without binary distortion.

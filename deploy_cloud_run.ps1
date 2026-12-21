@@ -1,8 +1,8 @@
 Param(
   [string]$ProjectId = $Env:GOOGLE_CLOUD_PROJECT,
   [string]$Region = "us-central1",
-  [string]$ServiceName = "veritas-api",
-  [string]$ImageTag = "veritas-api:latest"
+  [string]$ServiceName = "tattvya-ai-api",
+  [string]$ImageTag = "tattvya-ai-api:latest"
 )
 
 Write-Host "Building local image..."
@@ -11,7 +11,7 @@ docker build -t $ImageTag . || exit 1
 Write-Host "Configuring gcloud project $ProjectId";
 gcloud config set project $ProjectId || exit 1
 
-$registry="gcr.io/$ProjectId/veritas-api"
+$registry="gcr.io/$ProjectId/tattvya-ai-api"
 Write-Host "Tagging image as $registry";
 docker tag $ImageTag $registry || exit 1
 

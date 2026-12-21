@@ -1,5 +1,5 @@
 """
-Evidential Math Engine for Veritas.
+Evidential Math Engine for Tattvya AI.
 
 Calculates deterministic truth indices, confidence scores, and epistemic uncertainty
 from structured evidence items and their respective trust tiers.

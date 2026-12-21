@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.0.0] - 2026-12-21
+
+### Changed
+- Rebranded the product, API, prompts, telemetry namespace, dossier output, guest identity, share URLs, and deployment defaults as **Tattvya AI**.
+- Kept `VeritasBaaSClient` as a one-line Python compatibility alias for existing integrations.
+- Corrected README badge URLs to the actual `Akshat25-code/Veritas-AI` GitHub remote and `master` branch while the repository rename remains pending.
+
+### Fixed
+- `with_timeout()` no longer blocks during executor shutdown after a timed-out operation, so network fallbacks can return control to the API promptly.
+
 ## [3.0.1] - 2026-12-20
 *(Consolidates v3.0.1 base commit `5d90668` on 2026-10-09, CI/eval hardening commit `49e0df0` on 2026-12-18, and final release hardening on 2026-12-20.)*
 

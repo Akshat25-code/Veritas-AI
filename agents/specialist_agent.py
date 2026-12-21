@@ -1,5 +1,5 @@
 """
-Specialist Agent execution wrapper for Veritas 2.0.
+Specialist Agent execution wrapper for Tattvya AI 4.0.
 
 Instantiates any domain persona from agency-agents as an active sub-agent,
 instructing it to evaluate evidence through its specialized methodological lens.
@@ -37,7 +37,7 @@ class SpecialistAgent:
 
 ---
 TASK FOR THIS INVESTIGATION:
-You are acting as the {self.persona.name} for the truth assessment engine Veritas.
+You are acting as the {self.persona.name} for the truth assessment engine Tattvya AI.
 The User Claim is: "{claim}"
 
 Here is the empirical evidence gathered by The Detective:

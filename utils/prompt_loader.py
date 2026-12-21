@@ -1,5 +1,5 @@
 """
-Prompt Loader utility for Veritas.
+Prompt Loader utility for Tattvya AI.
 
 Decouples prompt engineering from Python source code by reading versioned
 Markdown prompt templates from the prompts/ directory.

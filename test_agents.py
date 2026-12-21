@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 def test_pipeline():
-    print("🚀 Starting Veritas Test Pipeline...")
+    print("🚀 Starting Tattvya AI Test Pipeline...")
     
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:

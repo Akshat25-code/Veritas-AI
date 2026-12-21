@@ -1,5 +1,5 @@
 """
-Academic & Primary Literature Retrieval Client for Veritas 2.0.
+Academic & Primary Literature Retrieval Client for Tattvya AI 4.0.
 
 Queries authoritative open-access scientific repositories (arXiv, PubMed, Semantic Scholar)
 to ground empirical claims in Tier S peer-reviewed literature.
@@ -19,7 +19,7 @@ class AcademicRetriever:
     def __init__(self, timeout: float = 6.0):
         self.timeout = timeout
         self.headers = {
-            "User-Agent": "Veritas-Research-Truth-Engine/2.0 (mailto:veritas-agent@hackathon.local)"
+            "User-Agent": "Tattvya-AI-Research-Truth-Engine/4.0 (mailto:tattvya-ai@hackathon.local)"
         }
 
     def search_arxiv(self, query: str, max_results: int = 3) -> List[Dict[str, Any]]:

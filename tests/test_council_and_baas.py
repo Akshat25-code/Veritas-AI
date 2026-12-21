@@ -1,7 +1,7 @@
 import pytest
 from pathlib import Path
 from agents.council_5agents import Mode2SeriousCouncilOrchestrator
-from utils.baas_client import VeritasBaaSClient, UserProfile
+from utils.baas_client import TattvyaBaaSClient, UserProfile
 
 def test_mode2_serious_council_investigation():
     orch = Mode2SeriousCouncilOrchestrator(provider="openai", api_key="mock_offline_key", model="gpt-4o")
@@ -19,7 +19,7 @@ def test_mode2_serious_council_investigation():
 
 def test_baas_guest_and_google_sessions(tmp_path):
     test_db = tmp_path / "test_baas.db"
-    baas = VeritasBaaSClient(db_path=test_db)
+    baas = TattvyaBaaSClient(db_path=test_db)
 
     # 1. Test Guest Session
     guest = baas.create_guest_session()
@@ -44,7 +44,7 @@ def test_baas_guest_and_google_sessions(tmp_path):
 
 def test_baas_dossier_library_and_sharing(tmp_path):
     test_db = tmp_path / "test_baas.db"
-    baas = VeritasBaaSClient(db_path=test_db)
+    baas = TattvyaBaaSClient(db_path=test_db)
     user = baas.authenticate_google_user("123", "test@test.com", "Test User")
 
     # 1. Save Dossier

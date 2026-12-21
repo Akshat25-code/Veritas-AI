@@ -18,7 +18,7 @@ from utils.timeouts import with_timeout
 
 
 class Orchestrator:
-    """Pipeline orchestrator for Veritas multi-agent investigation."""
+    """Pipeline orchestrator for Tattvya AI multi-agent investigation."""
 
     def __init__(self):
         self.memory = Memory()

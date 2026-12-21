@@ -1,5 +1,5 @@
 """
-Specialist Router for Veritas 2.0.
+Specialist Router for Tattvya AI 4.0.
 
 Dynamically maps an input claim or atomic proposition to relevant domain taxonomies
 and selects the top matching specialized agent personas from the agency-agents registry.

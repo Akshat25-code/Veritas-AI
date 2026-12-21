@@ -1,5 +1,5 @@
 """
-Veritas Design System & Theme Manager — 10/10 Glassmorphic Edition.
+Tattvya AI Design System & Theme Manager — 10/10 Glassmorphic Edition.
 Implements Deep Obsidian Dark Mode + Scholarly Light Mode with:
 hero header, segmented mode switcher, deliberation stepper,
 cards, pills, responsive grid, focus states, reduced-motion, print.
@@ -298,7 +298,7 @@ class ThemeManager:
         """
 
     @staticmethod
-    def apply_theme(theme_name: str = "Veritas Pro", theme_mode: str = "dark") -> str:
+    def apply_theme(theme_name: str = "Tattvya AI Pro", theme_mode: str = "dark") -> str:
         return ThemeManager.get_theme_css(theme_mode)
 
     @staticmethod

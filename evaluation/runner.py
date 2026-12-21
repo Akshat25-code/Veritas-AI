@@ -112,7 +112,7 @@ def run_benchmarks(refresh: bool = True):
 
 
 def run_dataset_evaluation(dataset_name: str = "fever", max_samples: int = 5) -> Dict[str, Any]:
-    """Evaluate Veritas swarm against standard truth dataset."""
+    """Evaluate the Tattvya AI swarm against a standard truth dataset."""
     ds_path = Path(__file__).resolve().parent / "datasets" / f"{dataset_name}_sample.json"
     if not ds_path.exists():
         raise FileNotFoundError(f"Dataset {dataset_name} not found at {ds_path}")
@@ -216,7 +216,7 @@ def _single_rag_predict(claim: str) -> tuple[str, float]:
 
 
 def _swarm_predict(claim: str, orch=None, stage_timeout: float = 10.0) -> tuple[str, float]:
-    """Full Veritas swarm prediction via Orchestrator."""
+    """Full Tattvya AI swarm prediction via Orchestrator."""
     orch = orch or Orchestrator()
     out = orch.run(claim, stage_timeout=stage_timeout)
     verdict = out.get("verdict") or {}
@@ -236,7 +236,7 @@ def run_ablation_study(dataset_name: str = "scifact", max_samples: int = 3) -> D
     Runs a REAL ablation experiment comparing measured (not hardcoded) configs:
     1. Zero-shot baseline (single prompt / ungrounded)
     2. Single RAG agent (search only, no specialists, no deconstruction)
-    3. Full Veritas Multi-Agent Swarm
+    3. Full Tattvya AI multi-agent swarm
     """
     ds_path = Path(__file__).resolve().parent / "datasets" / f"{dataset_name}_sample.json"
     with open(ds_path, "r", encoding="utf-8") as f:

@@ -1,12 +1,12 @@
-# 📸 Veritas Project Screenshots
+# 📸 Tattvya AI Project Screenshots
 
 ## 1. Home Page (Landing)
 The entry point for the application, featuring a minimalist "Modern SaaS" design.
 ![Home Page](home_page.png)
 
-## 2. Veritas App Interface
+## 2. Tattvya AI App Interface
 The main investigation console (Streamlit `main.py`: Chat / Serious Council / Library).
-![App Thumbnail](veritas_thumbnail.png)
+![Chat console](images/ui-chat.png)
 > **Note**: Sidebar holds BYOK vault, profile, mode switcher, and live metrics (investigations, cache hit ratio).
 
 ## 3. Verdict & Visualization — TODO capture

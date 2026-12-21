@@ -20,7 +20,7 @@ from utils.source_resolver import SourceCredibilityResolver
 from utils.retrieval.academic import AcademicRetriever
 from agents.mode1_fast_chat import CANONICAL_SCRIPTURE_REGISTRY
 
-logger = logging.getLogger("veritas.council_5agents")
+logger = logging.getLogger("tattvya_ai.council_5agents")
 
 
 class CanonicalSourceHunter:
@@ -99,7 +99,7 @@ class LinguisticAuditor:
     def investigate(self, claim: str, primary_sources: List[Dict[str, Any]]) -> Dict[str, Any]:
         src_summary = "\n".join([f"{s.get('reference')}: {s.get('original_text')} -> {s.get('translation')}" for s in primary_sources])
 
-        prompt = f"""You are the Linguistic & Translation Auditor for Veritas.
+        prompt = f"""You are the Linguistic & Translation Auditor for Tattvya AI.
 Claim to audit: "{claim}"
 Primary Sources Found:
 {src_summary}

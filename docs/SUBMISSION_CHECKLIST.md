@@ -1,10 +1,10 @@
-# Veritas Submission Checklist (honest status 2026-10-09)
+# Tattvya AI Submission Checklist (honest status 2026-10-09)
 
 Core Artifacts
 - [x] README enriched (architecture, metrics, benchmarks, deployment, reproducibility)
 - [x] Kaggle writeup finalized (see `KAGGLE_WRITEUP_OUTLINE.md`)
 - [x] Benchmark snapshot (`evaluation/results_snapshot.json`) committed
-- [ ] Screenshots: `home_page.png` + `veritas_thumbnail.png` present; `verdict_view.png` / `report_sample.png` still TODO (see `docs/SCREENSHOTS.md`)
+- [ ] Screenshots: `home_page.png` + `images/ui-chat.png` present; `verdict_view.png` / `report_sample.png` still TODO (see `docs/SCREENSHOTS.md`)
 - [ ] Demo video (≤3 min) uploaded and linked — TODO (no video file/URL in repo yet)
 - [x] License file (MIT) added
 - [x] CITATION.cff added
@@ -18,7 +18,7 @@ Quality & Reliability
 - [x] Devil's Advocate rerun triggers correctly (test coverage)
 
 Reproducibility
-- [ ] Docker build succeeds locally — TODO verify on maintainer machine (`docker build -t veritas:latest .`)
+- [ ] Docker build succeeds locally — TODO verify on maintainer machine (`docker build -t tattvya-ai:latest .`)
 - [x] `python -m streamlit run main.py` works with sample query
 - [x] FastAPI endpoint `/docs` available under uvicorn
 - [x] Environment variables documented (`.env.example`, `GEMINI_API_KEY` / BYOK / `FIREBASE_PROJECT_ID` / `OTEL_EXPORTER_OTLP_ENDPOINT`)

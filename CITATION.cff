@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use Veritas in academic work, please cite it using the metadata below."
-title: "Veritas: Multi-Agent Adversarial Truth Verification"
-version: "1.0.0"
-abstract: "Veritas orchestrates retrieval, critique, adjudication and adversarial stress-testing to produce structured truth assessments with fallback resilience."
+message: "If you use Tattvya AI in academic work, please cite it using the metadata below."
+title: "Tattvya AI: Multi-Agent Adversarial Truth Verification"
+version: "4.0.0"
+abstract: "Tattvya AI orchestrates retrieval, critique, adjudication and adversarial stress-testing to produce structured truth assessments with fallback resilience."
 authors:
-  - name: "Veritas Contributors"
+  - name: "Tattvya AI Contributors"
 license: "MIT"
-repository-code: "https://example.com/veritas"
+repository-code: "https://github.com/Akshat25-code/Veritas-AI"
 keywords: [agents, misinformation, truth-verification, ai, multi-agent]

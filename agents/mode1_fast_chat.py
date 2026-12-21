@@ -13,7 +13,7 @@ from utils.llm_gateway import UniversalLLMGateway
 from utils.retrieval.academic import AcademicRetriever
 from utils.source_resolver import SourceCredibilityResolver, GLOBAL_SOURCE_RESOLVER
 
-logger = logging.getLogger("veritas.mode1_fast_chat")
+logger = logging.getLogger("tattvya_ai.mode1_fast_chat")
 
 # Canonical Scripture Fast Registry (Guarantees zero-hallucination ground truth)
 CANONICAL_SCRIPTURE_REGISTRY: Dict[str, Dict[str, Any]] = {
@@ -184,7 +184,7 @@ class FastChatResponder:
 
         audit_context = json.dumps(audit_report.get("findings", []))
 
-        prompt = f"""You are Veritas, an objective, rigorous, and respectful fact-checking assistant.
+        prompt = f"""You are Tattvya AI, an objective, rigorous, and respectful fact-checking assistant.
 User Inquired: "{user_query}"
 
 VERIFIED SOURCES AVAILABLE:
@@ -201,7 +201,7 @@ INSTRUCTIONS:
 5. Keep the response crisp, engaging, and authoritative.
 """
         system_instruction = (
-            "You are Veritas Conversational Truth Engine. "
+            "You are Tattvya AI Conversational Truth Engine. "
             "Never invent facts or citations. Every factual assertion must be attributed to the provided sources."
         )
 

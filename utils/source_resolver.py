@@ -1,5 +1,5 @@
 """
-3-Tier Self-Learning Source Credibility Resolver for Veritas 2.0.
+3-Tier Self-Learning Source Credibility Resolver for Tattvya AI 4.0.
 
 Adopts the LiftMate pattern:
   Tier 1: Static JSON seed table (in-memory, 0 I/O)

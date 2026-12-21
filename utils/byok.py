@@ -1,5 +1,5 @@
 """
-Bring Your Own Key (BYOK) Management Module for Veritas.
+Bring Your Own Key (BYOK) Management Module for Tattvya AI.
 
 Enables users to supply their personal Gemini API keys (Free tier, Pay-as-you-go, or Enterprise),
 validates connectivity, handles 429 quota backoff, and persists session preferences.

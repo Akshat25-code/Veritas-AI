@@ -1,4 +1,4 @@
-# Veritas Deployment Guide
+# Tattvya AI Deployment Guide
 
 ## 1. Local (UI + API)
 ```powershell
@@ -9,13 +9,13 @@ uvicorn api.service:app --port 8000    # API :8000/docs
 
 ## 2. Docker (both services)
 ```powershell
-docker build -t veritas:latest .
-docker run -p 8000:8000 -p 8501:8501 -e GEMINI_API_KEY=$env:GEMINI_API_KEY veritas:latest
+docker build -t tattvya-ai:latest .
+docker run -p 8000:8000 -p 8501:8501 -e GEMINI_API_KEY=$env:GEMINI_API_KEY tattvya-ai:latest
 ```
 
 ## 3. Cloud Run (API)
 ```powershell
-./deploy_cloud_run.ps1 -ProjectId YOUR_GCP_PROJECT -ServiceName veritas-api -Region us-central1
+./deploy_cloud_run.ps1 -ProjectId YOUR_GCP_PROJECT -ServiceName tattvya-ai-api -Region us-central1
 ```
 Set `GEMINI_API_KEY` (and optionally `FIREBASE_PROJECT_ID`) as Cloud Run env vars.
 

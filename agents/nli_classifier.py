@@ -1,5 +1,5 @@
 """
-Natural Language Inference (NLI) Stance Engine for Veritas 2.0.
+Natural Language Inference (NLI) Stance Engine for Tattvya AI 4.0.
 
 Evaluates atomic propositions against retrieved evidence snippets to construct
 a formal stance matrix (SUPPORTS, REFUTES, NEUTRAL, EVIDENTIARY_VOID).

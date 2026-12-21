@@ -40,7 +40,7 @@ class ReportGenerator:
         
         # Title
         pdf.set_font("Arial", 'B', 16)
-        pdf.cell(0, 10, "Veritas Investigation Report", ln=True, align='C')
+        pdf.cell(0, 10, "Tattvya AI Investigation Dossier", ln=True, align='C')
         pdf.ln(10)
         
         # Query

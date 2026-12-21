@@ -1,5 +1,5 @@
 """
-Specialist Registry for Veritas 2.0.
+Specialist Registry for Tattvya AI 4.0.
 
 Discovers, parses, and indexes the 100+ domain-expert agent personas from the
 agency-agents/ catalog to enable dynamic Mixture-of-Specialists (MoS) routing.

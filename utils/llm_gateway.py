@@ -1,5 +1,5 @@
 """
-Veritas Universal LLM Gateway & Capability Gatekeeper.
+Tattvya AI Universal LLM Gateway & Capability Gatekeeper.
 Unified abstraction layer supporting Google Gemini, OpenAI, Anthropic Claude,
 Moonshot Kimi, DeepSeek, and Groq with strict minimum-generation capability enforcement.
 """
@@ -9,7 +9,7 @@ import json
 import logging
 from typing import Dict, Any, Tuple, Optional, List
 
-logger = logging.getLogger("veritas.llm_gateway")
+logger = logging.getLogger("tattvya_ai.llm_gateway")
 
 # Minimum generation registry: models permitted for multi-agent epistemic analysis
 ALLOWED_FRONTIER_MODELS: Dict[str, List[str]] = {
@@ -94,7 +94,7 @@ def validate_key_and_capabilities(
         if disallowed in model_lower:
             msg = (
                 f"⛔ Model generation too low: '{model_to_use}'. "
-                "Veritas multi-agent epistemic reasoning requires frontier models "
+                "Tattvya AI multi-agent epistemic reasoning requires frontier models "
                 "(e.g., GPT-4o+, Claude 3.5+, Gemini 2.0+, Kimi k1.5). "
                 "Please select an approved frontier reasoning model."
             )
@@ -168,7 +168,7 @@ class UniversalLLMGateway:
         for disallowed in DISALLOWED_OBSOLETE_MODELS:
             if disallowed in self.model.lower():
                 raise ValueError(
-                    f"Blocked model '{self.model}': Veritas requires frontier reasoning models."
+                    f"Blocked model '{self.model}': Tattvya AI requires frontier reasoning models."
                 )
 
         # 2. Offline Deterministic Fallback if no key is supplied

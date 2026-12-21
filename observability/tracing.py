@@ -16,7 +16,7 @@ if _OTLP_ENDPOINT:
         from opentelemetry.sdk.trace.export import BatchSpanProcessor
         from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
         trace.set_tracer_provider(TracerProvider())
-        _OTEL_TRACER = trace.get_tracer("veritas")
+        _OTEL_TRACER = trace.get_tracer("tattvya_ai")
         _OTEL_EXPORTER = OTLPSpanExporter(endpoint=_OTLP_ENDPOINT)
         trace.get_tracer_provider().add_span_processor(BatchSpanProcessor(_OTEL_EXPORTER))
     except Exception as e:

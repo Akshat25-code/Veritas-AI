@@ -1,5 +1,5 @@
 """
-Cloud BaaS (Backend-as-a-Service) Client for Veritas.
+Cloud BaaS (Backend-as-a-Service) Client for Tattvya AI.
 Integrates Firebase Authentication & Firestore with graceful local SQLite fallback.
 Provides:
 - 1-Click Google Sign-In & Guest Mode
@@ -23,7 +23,7 @@ class UserProfile:
     def __init__(
         self,
         uid: str,
-        email: str = "guest@veritas.local",
+        email: str = "guest@tattvya.local",
         display_name: str = "Guest Explorer",
         photo_url: str = "",
         tier: str = "Guest",
@@ -53,7 +53,7 @@ class UserProfile:
         }
 
 
-class VeritasBaaSClient:
+class TattvyaBaaSClient:
     """Universal BaaS client connecting to Firebase or high-speed local store.
 
     Backend selection:
@@ -159,7 +159,7 @@ class VeritasBaaSClient:
         guest_uid = f"guest_{int(time.time()*1000)}"
         profile = UserProfile(
             uid=guest_uid,
-            email="guest@veritas.local",
+            email="guest@tattvya.local",
             display_name="Guest Researcher",
             tier="Guest Explorer",
             is_authenticated=False
@@ -352,13 +352,17 @@ class VeritasBaaSClient:
         with sqlite3.connect(self.db_path) as conn:
             conn.execute("UPDATE dossiers SET is_public = 1 WHERE dossier_id = ?", (dossier_id,))
             conn.commit()
-        return f"https://veritas-ai.web.app/share/{dossier_id}"
+        return f"https://tattvya.web.app/share/{dossier_id}"
 
     def generate_embed_badge(self, truth_score: float, verdict: str) -> str:
         """Returns an HTML badge snippet to embed on external sites or social media."""
         color = "#10B981" if truth_score >= 70 else ("#EF4444" if truth_score <= 30 else "#F59E0B")
         return f"""<div style="display:inline-flex;align-items:center;background:#0d1117;border:1px solid {color};padding:4px 10px;border-radius:6px;font-family:sans-serif;font-size:12px;color:#fff;">
-<span style="font-weight:bold;margin-right:6px;color:{color};">⚖️ VERITAS:</span>
+<span style="font-weight:bold;margin-right:6px;color:{color};">⚖️ TATTVYA AI:</span>
 <span style="margin-right:6px;">{verdict}</span>
 <span style="background:{color};color:#000;font-weight:bold;padding:1px 5px;border-radius:4px;">{truth_score:.0f}%</span>
 </div>"""
+
+
+# Compatibility for integrations that imported the pre-v4 class name.
+VeritasBaaSClient = TattvyaBaaSClient

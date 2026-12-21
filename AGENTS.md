@@ -1,14 +1,14 @@
 # AGENTS.md
 
-Repository guidance for AI coding agents working in this codebase (`origin`: `https://github.com/Akshat25-code/Veritas-AI`, default branch: `master`, current release target: `v3.0.1`).
+Repository guidance for AI coding agents working in this codebase (`origin`: `https://github.com/Akshat25-code/tattvya-AI`, default branch: `master`, current release target: `v3.0.1`).
 
-> Note on naming: the repository remote is `Akshat25-code/Veritas-AI` and committed Python code uses **Veritas**. Uncommitted planning/design docs (`PLAN.md`, `DESIGN.md`, `FLOW.md`) outline a future **Tattvya v4.0** rebrand; do not rename symbols or URLs unless explicitly requested. For the multi-agent product specification, see [`AGENT.md`](AGENT.md).
+> Use **Tattvya AI** for product branding. Existing integrations may still import the legacy `VeritasBaaSClient` alias.
 
 ## Architecture Overview
 
 The repository contains **two separate pipelines** that are not currently wired together:
 
-1. **Streamlit UI pipeline (`main.py`)** — uses [`utils/llm_gateway.py`](utils/llm_gateway.py) (`UniversalLLMGateway`) and [`utils/baas_client.py`](utils/baas_client.py) (`VeritasBaaSClient`, Firestore with local SQLite fallback at `data/baas_local.db`):
+1. **Streamlit UI pipeline (`main.py`)** — uses [`utils/llm_gateway.py`](utils/llm_gateway.py) (`UniversalLLMGateway`) and [`utils/baas_client.py`](utils/baas_client.py) (`TattvyaBaaSClient`, Firestore with local SQLite fallback at `data/baas_local.db`):
    - **Mode 1 — Fast Fact-Check** ([`agents/mode1_fast_chat.py`](agents/mode1_fast_chat.py)): `FastSourceRetriever` → `FastFactAuditor` → `FastChatResponder` with mandatory `[Source N]` citations and an escalation package.
    - **Mode 2 — 5-Agent Council** ([`agents/council_5agents.py`](agents/council_5agents.py)): `CanonicalSourceHunter` → `LinguisticAuditor` → `ContextAnchor` → `MythDebunker` → `ConsensusJudge` (Bayesian/evidential scoring via `EvidentialMathEngine`). `main.py` runs these agents inline to stream staged progress in `st.status`.
    - **Archive** — persisted dossier/chat index with search, tag filter, public share link, and embeddable HTML badge.

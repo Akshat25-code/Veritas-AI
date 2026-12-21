@@ -215,7 +215,7 @@ The Veritas architecture is engineered with industrial software guarantees:
 
 ```bash
 # Clone and verify 100% test pass rate
-git clone https://github.com/Akshat25-code/Veritas-AI.git
+git clone https://github.com/Akshat25-code/tattvya-AI.git
 cd capstone_project
 python -m pytest tests/ -v
 # Run Streamlit Research Dossier

@@ -637,7 +637,7 @@ st.markdown(
     """
     <div class="veritas-footer">
       <span>⚖️ Tattvya AI v3.0.1 · Deterministic fallback works offline · BYOK keys never leave your browser</span>
-      <span><a href="https://github.com/Akshat25-code/Veritas-AI" target="_blank" rel="noopener">GitHub</a> · <a href="http://localhost:8000/docs" target="_blank" rel="noopener">API docs</a> · WCAG-aware contrast · Reduced-motion respected</span>
+      <span><a href="https://github.com/Akshat25-code/tattvya-AI" target="_blank" rel="noopener">GitHub</a> · <a href="http://localhost:8000/docs" target="_blank" rel="noopener">API docs</a> · WCAG-aware contrast · Reduced-motion respected</span>
     </div>
     """,
     unsafe_allow_html=True,

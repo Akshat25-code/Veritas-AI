@@ -2,11 +2,11 @@
 
 > **"Trust, but verify."** — A multi-agent epistemic truth engine that grounds every claim in primary sources, scores it with Bayesian math, and shows its work.
 
-[![CI](https://img.shields.io/github/actions/workflow/status/Akshat25-code/Veritas-AI/ci.yml?branch=master&label=CI)](https://github.com/Akshat25-code/Veritas-AI/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Akshat25-code/Veritas-AI?label=release)](https://github.com/Akshat25-code/Veritas-AI/releases/latest)
-[![License](https://img.shields.io/github/license/Akshat25-code/Veritas-AI?color=green)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/Akshat25-code/Veritas-AI?style=flat)](https://github.com/Akshat25-code/Veritas-AI/stargazers)
-[![Forks](https://img.shields.io/github/forks/Akshat25-code/Veritas-AI?style=flat)](https://github.com/Akshat25-code/Veritas-AI/network/members)
+[![CI](https://img.shields.io/github/actions/workflow/status/Akshat25-code/tattvya-AI/ci.yml?branch=master&label=CI)](https://github.com/Akshat25-code/tattvya-AI/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Akshat25-code/tattvya-AI?label=release)](https://github.com/Akshat25-code/tattvya-AI/releases/latest)
+[![License](https://img.shields.io/github/license/Akshat25-code/tattvya-AI?color=green)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Akshat25-code/tattvya-AI?style=flat)](https://github.com/Akshat25-code/tattvya-AI/stargazers)
+[![Forks](https://img.shields.io/github/forks/Akshat25-code/tattvya-AI?style=flat)](https://github.com/Akshat25-code/tattvya-AI/network/members)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-5%2F5%20offline-brightgreen)](evaluation/benchmarks_results_clean.json)
 [![Evals](https://img.shields.io/badge/eval%20claims-301-blue)](evaluation/datasets/)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](requirements.txt)
@@ -126,8 +126,8 @@ Bias axes from text + tier mix (no LLM numbers): emotional ↑ on sensational cu
 **Prereqs:** Python 3.10+, `pip`. No API key needed (offline fallback works).
 
 ```powershell
-git clone https://github.com/Akshat25-code/Veritas-AI.git
-cd Veritas-AI
+git clone https://github.com/Akshat25-code/tattvya-AI.git
+cd tattvya-AI
 pip install -r requirements.txt
 Copy-Item .env.example .env   # optional — fill keys for semantic scoring
 ```

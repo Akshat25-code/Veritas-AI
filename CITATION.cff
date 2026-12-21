@@ -6,5 +6,5 @@ abstract: "Tattvya AI orchestrates retrieval, critique, adjudication and adversa
 authors:
   - name: "Tattvya AI Contributors"
 license: "MIT"
-repository-code: "https://github.com/Akshat25-code/Veritas-AI"
+repository-code: "https://github.com/Akshat25-code/tattvya-AI"
 keywords: [agents, misinformation, truth-verification, ai, multi-agent]
